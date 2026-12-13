@@ -16,6 +16,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.0.1",
+          "date": "2026-12-13",
+          "localizedDescription": "v1.0.1 (UI & File Manager Polish Release): Adds Floating Liquid Glass Tab Bar with smooth transitions, direct Files & Folders navigation without file-type pills, multi-select batch bars + Swipe-to-Delete in Downloads and Files, refined #000000 OLED Black surfaces across all screens/sheets, and permanent Data Details inside Settings.",
+          "downloadURL": "https://github.com/Parbindersran/DownMergrPro-Releases/releases/download/v1.0.1/DownMergrPro-v1.0.1.ipa",
+          "size": 18016836,
+          "sha256": "398c1f2dc36659dbbd82d37458c311ba963e672f11f3274beb0f63897a58df6e",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.0",
           "date": "2026-12-13",
           "localizedDescription": "v1.0.0 (Unsigned IPA for TrollStore / Certificate Signing): Initial iOS/iPadOS release featuring Dual-Route Wi-Fi + Cellular Boost (8-256 threads), I Have Unlimited MB Data instant Boost toggle, Background Media Downloading (URLSession + AVAssetDownloadURLSession/.m3u8 + Boost range handoff), Torrent metadata & queue manager, Shield Blocker Browser, Dedicated Media Tab (5 player styles + video player), ZIP/TAR/GZ Archives, Liquid Glass & OLED Black themes, 8 App Icons (4 Normal + 4 Dark), Dynamic Island widget, and Share/Safari extensions.",

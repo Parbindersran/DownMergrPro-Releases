@@ -4,7 +4,7 @@
   <p><strong>Dual-Route Wi-Fi + Cellular Boost Downloader (8–256 Threads), Background Media &amp; <code>.m3u8</code> Merger, BitTorrent Client, Shield Browser &amp; All-Format Media Player</strong></p>
   <p>
     <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases">
-      <img src="https://img.shields.io/badge/iOS%20%2F%20iPadOS-v1.0.0%20(.ipa)-0EA5E9?style=for-the-badge&logo=apple&logoColor=white" alt="iOS v1.0.0" />
+      <img src="https://img.shields.io/badge/iOS%20%2F%20iPadOS-v1.0.1%20(.ipa)-0EA5E9?style=for-the-badge&logo=apple&logoColor=white" alt="iOS v1.0.1" />
     </a>
     <a href="#android-phase-2">
       <img src="https://img.shields.io/badge/Android-Phase%202%20(.apk)-10B981?style=for-the-badge&logo=android&logoColor=white" alt="Android Phase 2" />
@@ -38,8 +38,8 @@
 - **🧲 BitTorrent & Magnet (`libtorrent`):** `.torrent` file tree picking, sequential piece streaming, custom tracker injection, piece checkpoint resume, and configurable seeding rules.
 - **🛡 Shield Blocker Browser & Sniffer:** Multi-tab WebView with on-device content blocking, runtime filter updater, header-forwarding downloads (`Cookie`, `User-Agent`, `Referer`), and `.m3u8` / DASH stream sniffer.
 - **🎵 Dedicated Media Tab (5 Music Styles + Advanced Video Player):** Choose from **Prism Glass**, **Pulse Dark**, **Wave Stream**, **Theater Stage**, and **Minimal Clean** with 10-band EQ, `.lrc` lyrics, Hi-Res FLAC/ALAC/OPUS playback, plus gesture HUD video player with Picture-in-Picture and subtitle sync.
-- **🗂 Files, Zip & Archives + Wi-Fi Server:** Swipe Left/Right row actions, submenu `.zip` compression, `ZIP`/`7z`/`RAR`/`TAR.GZ` extraction, and browser Wi-Fi file server.
-- **🎨 Liquid Glass + OLED Black UI & Customizable Layout:** Pure `#000000` **OLED Black** mode, `4` accent palettes, **Dynamic Island** & Lock Screen Live Activities, customizable tab positions, and **8 App Icons (4 Normal + 4 Dark)**.
+- **🗂 Direct Files, Folders, Zip & Wi-Fi Server:** Clean folder drill-down without file-type clutter, multi-select batch bar, Swipe-to-Delete (`allowsFullSwipe`), submenu `.zip` compression, `ZIP`/`7z`/`RAR`/`TAR.GZ` extraction, and browser Wi-Fi file server.
+- **🎨 Floating Liquid Glass + Comfortable OLED Black UI:** Pure `#000000` **OLED Black** mode across all tabs & sheets, `4` accent palettes, **Dynamic Island** & Lock Screen Live Activities, customizable tab positions, Data Details permanently in Settings, and **8 App Icons (4 Normal + 4 Dark)**.
 
 ---
 
