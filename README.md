@@ -6,8 +6,8 @@
     <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases">
       <img src="https://img.shields.io/badge/iOS%20%2F%20iPadOS-v1.0.1%20(.ipa)-0EA5E9?style=for-the-badge&logo=apple&logoColor=white" alt="iOS v1.0.1" />
     </a>
-    <a href="https://github.com/Parbindersran/DownMergrPro-Android">
-      <img src="https://img.shields.io/badge/Android-Source%20Available%20(.apk)-10B981?style=for-the-badge&logo=android&logoColor=white" alt="Android Source Available" />
+    <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases">
+      <img src="https://img.shields.io/badge/Android%20%2F%20iOS-v1.0.1%20(.apk%20%2F%20.ipa)-10B981?style=for-the-badge&logo=android&logoColor=white" alt="Android v1.0.1" />
     </a>
     <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases">
       <img src="https://img.shields.io/github/downloads/Parbindersran/DownMergrPro-Releases/total?style=for-the-badge&color=06B6D4&label=Total%20Downloads" alt="Total Downloads" />
@@ -27,7 +27,7 @@
 
 > **⭐ Support DownMergr Pro:** Built solo by [**Parbinder Singh Sran (@Parbindersran)**](https://github.com/Parbindersran) with zero ads, zero subscriptions, and 100% on-device privacy. If it speeds up your downloads or saves you time, please consider giving this repo a [**Star on GitHub**](https://github.com/Parbindersran/DownMergrPro-Releases/stargazers)! Have a bug, query, or idea? [**Submit feedback on our portal**](https://parbindersran.github.io/DownMergrPro-Releases/feedback.html).
 
-> **Note:** This public repository hosts releases, GitHub Pages, the AltStore/SideStore `apps.json` feed, and community feedback. iOS source code is maintained privately in `Parbindersran/DownMergrPro-iOS`. Android source code is maintained privately in `Parbindersran/DownMergrPro-Android`.
+> **Note:** This public repository hosts releases, GitHub Pages, the AltStore/SideStore `apps.json` feed, and community feedback. Application source code is maintained privately.
 
 ---
 
@@ -72,23 +72,4 @@ https://raw.githubusercontent.com/Parbindersran/DownMergrPro-Releases/main/apps.
 
 ### Sideload Options
 - **TrollStore / Paid Developer Certificate:** Install the signed `.ipa` directly from [GitHub Releases](https://github.com/Parbindersran/DownMergrPro-Releases/releases) with full `group.com.parbindersran.DownMergr` App Group, `DownMergrShareExtension`, `DownMergrSafariExtension`, `BGTaskScheduler`, and `ActivityKit` Live Activities support.
-- **<a id="android-phase-2"></a>Android (`API 29+`, `arm64-v8a` / `x86_64`):** Native Kotlin/Jetpack Compose `.apk` builds are published alongside iOS `.ipa` releases. Source code available at [Parbindersran/DownMergrPro-Android](https://github.com/Parbindersran/DownMergrPro-Android).
-
----
-
-## 🏗 Android Architecture (Phase 2 — Kotlin/Jetpack Compose)
-
-| Layer | Technology |
-|-------|------------|
-| **UI** | Jetpack Compose + Material3 (4 themes × 4 accents) |
-| **DI** | Hilt |
-| **HTTP** | Ktor + OkHttp (Boost: 8–256 threads, multi-mirror, dual-route Wi-Fi/Cellular) |
-| **Torrent** | libtorrent4j (TODO — currently MockTorrentAdapter) |
-| **Media** | ExoPlayer (10-band EQ, `.lrc` lyrics, crossfade, A-B loop, sleep timer, 0.5×–2× speed) |
-| **Browser** | WebView + JavaScript injection (content blocker, media sniffer) |
-| **Persistence** | Room + DataStore (RxJava) |
-| **Background** | WorkManager + Foreground Service (`DATA_SYNC`) |
-| **Security** | BiometricPrompt (Face ID / Fingerprint) |
-| **Local Transfer** | HTTP File Server (`com.sun.net.httpserver`) |
-
-**Source:** Private repo at `Parbindersran/DownMergrPro-Android` — builds published to this releases repo.
+- **Android (`API 29+`, `arm64-v8a` / `x86_64`):** Native `.apk` builds are published alongside iOS `.ipa` releases on the [Releases page](https://github.com/Parbindersran/DownMergrPro-Releases/releases).
