@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DownMergr Pro — iOS, iPadOS &amp; Android Official Releases</title>
+  <meta name="description" content="Download DownMergr Pro (.ipa &amp; .apk): Dual-Route Wi-Fi + Cellular Boost Downloader (8-256 threads), Background Media &amp; .m3u8 Merger, BitTorrent, Shield Browser, Liquid Glass + OLED Black UI by Parbinder Singh Sran." />
+  <link rel="icon" type="image/png" href="app-icon.png" />
+  <style>
+    :root {
+      --bg: #070b14;
+      --card: rgba(255, 255, 255, 0.06);
+      --border: rgba(255, 255, 255, 0.12);
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #0ea5e9;
+      --accent-2: #22d3ee;
+      --green: #10b981;
+    }
+    body.oled {
+      --bg: #000000;
+      --card: rgba(18, 19, 22, 0.92);
+      --border: rgba(255, 255, 255, 0.12);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(900px 500px at 15% -10%, rgba(14, 165, 233, 0.25), transparent 60%),
+        radial-gradient(700px 450px at 85% 0%, rgba(16, 185, 129, 0.2), transparent 55%),
+        var(--bg);
+      line-height: 1.55;
+      transition: background 0.2s ease;
+    }
+    body.oled {
+      background: #000000;
+    }
+    .wrap {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 40px 20px 72px;
+    }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 32px;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .topbar a, .theme-btn {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 500;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 0;
+      font-family: inherit;
+    }
+    .topbar a:hover, .theme-btn:hover { color: var(--text); }
+    .hero {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 28px;
+      padding: 32px;
+      backdrop-filter: blur(18px);
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+    @media (max-width: 640px) {
+      .hero { grid-template-columns: 1fr; text-align: center; padding: 24px; }
+      .hero img { margin: 0 auto; }
+      .actions, .badges { justify-content: center; }
+    }
+    .hero img {
+      width: 104px;
+      height: 104px;
+      border-radius: 24px;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(26px, 4vw, 34px);
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      margin: 0 0 16px;
+      color: var(--muted);
+      font-size: 15.5px;
+    }
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+    .badge {
+      padding: 4px 11px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 600;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid var(--border);
+    }
+    .badge.blue { background: rgba(14, 165, 233, 0.16); border-color: rgba(56, 189, 248, 0.35); color: #bae6fd; }
+    .badge.green { background: rgba(16, 185, 129, 0.16); border-color: rgba(52, 211, 153, 0.35); color: #a7f3d0; }
+    .badge.amber { background: rgba(245, 158, 11, 0.16); border-color: rgba(251, 191, 36, 0.35); color: #fde68a; }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 18px;
+      border-radius: 14px;
+      font-weight: 600;
+      font-size: 14px;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid var(--border);
+      transition: transform 0.12s ease, opacity 0.12s ease;
+    }
+    .btn:hover { transform: translateY(-1px); opacity: 0.95; }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent), #0284c7);
+      color: #fff;
+      border-color: transparent;
+      box-shadow: 0 10px 24px rgba(14, 165, 233, 0.3);
+    }
+    .btn-android {
+      background: linear-gradient(135deg, #10b981, #059669);
+      color: #fff;
+      border-color: transparent;
+      box-shadow: 0 10px 24px rgba(16, 185, 129, 0.28);
+    }
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--text);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 16px;
+      margin-top: 22px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 22px;
+    }
+    .card h2 {
+      margin: 0 0 10px;
+      font-size: 18px;
+    }
+    .card p, .card li {
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .card ul, .card ol {
+      margin: 8px 0 0;
+      padding-left: 18px;
+    }
+    .codebox {
+      background: rgba(0, 0, 0, 0.42);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12px;
+      word-break: break-all;
+      color: #e2e8f0;
+      margin: 10px 0;
+    }
+    .meta-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+    }
+    .meta-table td {
+      padding: 8px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .meta-table td:first-child { color: var(--muted); width: 140px; }
+    .meta-table tr:last-child td { border-bottom: none; }
+    .icons-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+      gap: 12px;
+      margin-top: 14px;
+    }
+    .icon-item {
+      background: rgba(0, 0, 0, 0.28);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 12px 8px;
+      text-align: center;
+    }
+    .icon-item img {
+      width: 68px;
+      height: 68px;
+      border-radius: 16px;
+      display: block;
+      margin: 0 auto 8px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+    }
+    .icon-item strong { display: block; font-size: 12.5px; color: var(--text); }
+    .icon-item span { font-size: 11px; color: var(--muted); }
+    .dl-pill {
+      display: inline-block;
+      padding: 2px 9px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      background: rgba(14, 165, 233, 0.18);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      color: #bae6fd;
+    }
+    .humble-card {
+      margin-top: 22px;
+      background: linear-gradient(135deg, rgba(251, 191, 36, 0.11), rgba(14, 165, 233, 0.12));
+      border: 1px solid rgba(251, 191, 36, 0.34);
+      border-radius: 22px;
+      padding: 22px 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.16);
+    }
+    .humble-copy { max-width: 560px; }
+    .humble-title { font-size: 18px; font-weight: 800; margin: 0 0 6px; }
+    .humble-text { margin: 0; font-size: 14px; color: #e2e8f0; }
+    .humble-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .btn-star {
+      background: linear-gradient(135deg, #f59e0b, #d97706);
+      color: #090d16;
+      border-color: transparent;
+      box-shadow: 0 10px 24px rgba(245, 158, 11, 0.28);
+    }
+    .footer {
+      margin-top: 36px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .footer a { color: var(--accent-2); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="topbar">
+      <a href="https://github.com/Parbindersran">← @Parbindersran Profile</a>
+      <div style="display:flex;gap:16px;flex-wrap:wrap;align-items:center;">
+        <button class="theme-btn" id="oledToggle" onclick="toggleOled()">◐ OLED Black: Off</button>
+        <a href="feedback.html">💬 Bugs &amp; Feature Requests</a>
+        <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases">GitHub Releases ↗</a>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <img src="app-icon.png" alt="DownMergr Pro App Icon" />
+      <div>
+        <h1>DownMergr Pro for iOS &amp; Android</h1>
+        <p class="subtitle">Multi-engine download manager with Wi-Fi + Mobile Data Boost (8–256 threads), background media &amp; <code>.m3u8</code> merging, BitTorrent client, Shield Blocker browser, 5-style Music Player, Advanced Video Player &amp; OLED Black Liquid Glass UI.</p>
+        <div class="badges">
+          <span class="badge blue">iOS / iPadOS v1.0.0 (.ipa)</span>
+          <span class="badge green">Android Phase 2 (.apk)</span>
+          <span class="badge" id="totalDownloadsBadge">Releases &amp; Sideload</span>
+          <span class="badge amber" id="starsBadge">★ Star on GitHub</span>
+          <span class="badge">100% On-Device Privacy</span>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://github.com/Parbindersran/DownMergrPro-Releases/releases">🍎 Get iOS .IPA (v1.0.0)</a>
+          <a class="btn btn-secondary" href="altstore://source?url=https://raw.githubusercontent.com/Parbindersran/DownMergrPro-Releases/main/apps.json">⚡ Add to AltStore / SideStore</a>
+          <a class="btn btn-android" href="https://github.com/Parbindersran/DownMergrPro-Releases/releases">🤖 Android (.apk — Phase 2)</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" style="margin-top:22px;">
+      <h2>🎨 8 Selectable App Icons (4 Normal + 4 Dark)</h2>
+      <p style="margin:0;">Switch icons right inside <strong>Settings → Appearance &amp; Tabs → App Icons</strong> (no jailbreak needed).</p>
+      <div class="icons-grid">
+        <div class="icon-item"><img src="icons/normal-1-ocean.png" alt="Ocean Flow" /><strong>Ocean Flow</strong><span>Normal</span></div>
+        <div class="icon-item"><img src="icons/normal-2-emerald.png" alt="Emerald Mint" /><strong>Emerald Mint</strong><span>Normal</span></div>
+        <div class="icon-item"><img src="icons/normal-3-sunset.png" alt="Sunset Coral" /><strong>Sunset Coral</strong><span>Normal</span></div>
+        <div class="icon-item"><img src="icons/normal-4-silver.png" alt="Silver Frost" /><strong>Silver Frost</strong><span>Normal</span></div>
+        <div class="icon-item"><img src="icons/dark-1-obsidian.png" alt="Obsidian Blue" /><strong>Obsidian Blue</strong><span>Dark</span></div>
+        <div class="icon-item"><img src="icons/dark-2-midnight.png" alt="Midnight Iris" /><strong>Midnight Iris</strong><span>Dark</span></div>
+        <div class="icon-item"><img src="icons/dark-3-carbon.png" alt="Carbon Emerald" /><strong>Carbon Emerald</strong><span>Dark</span></div>
+        <div class="icon-item"><img src="icons/dark-4-stealth.png" alt="Stealth Mono" /><strong>Stealth Mono</strong><span>Dark</span></div>
+      </div>
+    </section>
+
+    <div class="grid">
+      <section class="card">
+        <h2>⚡ Dual-Route Boost &amp; Unlimited MB Toggle</h2>
+        <ul>
+          <li><strong>Wi-Fi + Cellular Speed Merging:</strong> Splits byte ranges simultaneously across Wi-Fi and Mobile Data (<code>8–256</code> selectable threads) and across multiple mirrors.</li>
+          <li><strong>I Have Unlimited MB Data:</strong> Enable once in Settings so Boost starts immediately without ever asking cellular permission again.</li>
+          <li><strong>True Background Media Downloading:</strong> Background <code>URLSession</code>, <code>.m3u8</code> / DASH background segment merging (<code>AVAssetDownloadURLSession</code>), and Boost range handoff keep media downloading while locked or minimized.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>🎵 Media Tab, Browser &amp; OLED Black UI</h2>
+        <ul>
+          <li><strong>Dedicated Media Tab:</strong> 5 selectable copyright-safe audio player layouts (Prism Glass, Pulse Dark, Wave Stream, Theater Stage, Minimal Clean), 10-band EQ, <code>.lrc</code> lyrics, and gesture HUD video player with PiP &amp; subtitle offset.</li>
+          <li><strong>Shield Blocker Browser + Sniffer:</strong> On-device content blocking, custom allow/block rules, cookie/header forwarding, and <code>.m3u8</code> detection.</li>
+          <li><strong>Liquid Glass &amp; OLED Black:</strong> Pure <code>#000000</code> OLED Black mode, 4 color palettes, customizable tab bar, Dynamic Island, and Live Activities.</li>
+        </ul>
+      </section>
+    </div>
+
+    <div class="grid">
+      <section class="card">
+        <h2>AltStore / SideStore Source (iOS)</h2>
+        <p>Add this feed URL once inside AltStore or SideStore (<code>Sources → +</code>) to install and receive future DownMergr Pro updates:</p>
+        <div class="codebox" id="sourceUrl">https://raw.githubusercontent.com/Parbindersran/DownMergrPro-Releases/main/apps.json</div>
+        <button class="btn btn-secondary" type="button" onclick="copySource()">Copy Source URL</button>
+        <span id="copyState" style="margin-left: 10px; font-size: 13px; color: #6ee7b7;"></span>
+      </section>
+
+      <section class="card">
+        <h2>Release &amp; App Info</h2>
+        <table class="meta-table" id="versionsTable">
+          <tr><td>Bundle ID</td><td><code>com.parbindersran.DownMergr</code></td></tr>
+          <tr><td>Developer</td><td>Parbinder Singh Sran (@Parbindersran)</td></tr>
+          <tr><td>Latest iOS</td><td><strong>v1.0.0</strong> <span class="dl-pill" data-tag="v1.0.0">CI Release</span></td></tr>
+          <tr><td>Deep Link</td><td><code>downmergr://add?url=...</code></td></tr>
+          <tr><td>Privacy</td><td>100% On-Device · Zero Tracking</td></tr>
+        </table>
+      </section>
+    </div>
+
+    <section class="humble-card">
+      <div class="humble-copy">
+        <p class="humble-title">⭐ Enjoying DownMergr Pro? A humble request…</p>
+        <p class="humble-text">DownMergr Pro is shared completely free with zero ads, zero tracking, and zero subscriptions. If it speeds up your downloads or media workflows, leaving a quick <strong>Star on GitHub</strong> helps others discover it and supports future updates!</p>
+      </div>
+      <div class="humble-actions">
+        <a class="btn btn-star" href="https://github.com/Parbindersran/DownMergrPro-Releases/stargazers" target="_blank" rel="noopener">⭐ Star on GitHub</a>
+        <a class="btn btn-secondary" href="feedback.html">💬 Bugs, Queries &amp; Ideas</a>
+      </div>
+    </section>
+
+    <footer class="footer">
+      Published by <a href="https://github.com/Parbindersran">Parbinder Singh Sran (@Parbindersran)</a> · Zero accounts, zero analytics, 100% on-device.
+    </footer>
+  </div>
+
+  <script>
+    function toggleOled() {
+      const active = document.body.classList.toggle('oled');
+      document.getElementById('oledToggle').textContent = active ? '◐ OLED Black: On' : '◐ OLED Black: Off';
+    }
+
+    function copySource() {
+      const url = document.getElementById('sourceUrl').textContent.trim();
+      navigator.clipboard.writeText(url).then(() => {
+        document.getElementById('copyState').textContent = 'Copied!';
+        setTimeout(() => { document.getElementById('copyState').textContent = ''; }, 2000);
+      });
+    }
+
+    (async function loadLiveStats() {
+      try {
+        const [relRes, repoRes] = await Promise.all([
+          fetch('https://api.github.com/repos/Parbindersran/DownMergrPro-Releases/releases'),
+          fetch('https://api.github.com/repos/Parbindersran/DownMergrPro-Releases')
+        ]);
+        if (relRes.ok) {
+          const releases = await relRes.json();
+          let total = 0;
+          const byTag = {};
+          for (const r of releases) {
+            const sum = (r.assets || []).reduce((acc, a) => acc + (a.download_count || 0), 0);
+            byTag[r.tag_name] = sum;
+            total += sum;
+          }
+          const totalEl = document.getElementById('totalDownloadsBadge');
+          if (totalEl && total > 0) totalEl.textContent = `${total.toLocaleString()} Total Downloads`;
+          document.querySelectorAll('.dl-pill[data-tag]').forEach(el => {
+            const tag = el.getAttribute('data-tag');
+            if (tag in byTag) {
+              el.textContent = `${byTag[tag]} downloads`;
+            }
+          });
+        }
+        if (repoRes.ok) {
+          const repo = await repoRes.json();
+          const starEl = document.getElementById('starsBadge');
+          if (starEl && typeof repo.stargazers_count === 'number') {
+            starEl.textContent = `★ ${repo.stargazers_count} Stars`;
+          }
+        }
+      } catch (_) {}
+    })();
+  </script>
+</body>
+</html>

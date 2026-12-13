@@ -1,0 +1,40 @@
+{
+  "name": "DownMergr Pro Releases",
+  "identifier": "com.parbindersran.downmergrpro.source",
+  "subtitle": "Dual-Route Wi-Fi + Mobile Boost Downloader, Background Media & .m3u8 Merger, BitTorrent, and Shield Browser",
+  "website": "https://parbindersran.github.io/DownMergrPro-Releases/",
+  "sourceURL": "https://raw.githubusercontent.com/Parbindersran/DownMergrPro-Releases/main/apps.json",
+  "apps": [
+    {
+      "name": "DownMergr Pro",
+      "bundleIdentifier": "com.parbindersran.DownMergr",
+      "developerName": "Parbinder Singh Sran",
+      "subtitle": "Multi-Engine Boost Downloader, Background Media & Player",
+      "localizedDescription": "DownMergr Pro combines Simple HTTP (background URLSession), Dual-Route Wi-Fi + Cellular & Multi-Mirror Boost (8-256 threads), BitTorrent + Magnet seeding, HLS (.m3u8) / DASH background media sniffing & MP4 merging, Shield Blocker Browser, dedicated 5-style Music & Advanced Video Player, Zip/7z/RAR Archive Manager, Wi-Fi File Server, Liquid Glass + OLED Black UI, 8 App Icons (4 Normal + 4 Dark), and Live Activities + Dynamic Island — 100% on-device with zero tracking.",
+      "iconURL": "https://raw.githubusercontent.com/Parbindersran/DownMergrPro-Releases/main/assets/app-icon.png",
+      "tintColor": "#0EA5E9",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-13",
+          "localizedDescription": "v1.0.0: Initial iOS/iPadOS release featuring Dual-Route Wi-Fi + Cellular Boost (8-256 threads), I Have Unlimited MB Data instant Boost toggle, Background Media Downloading (URLSession + AVAssetDownloadURLSession/.m3u8 + Boost range handoff), BitTorrent + Seeding, Shield Blocker Browser, Dedicated Media Tab (5 player styles + PiP video), Zip/7z/RAR Archives, Liquid Glass & OLED Black themes, 8 App Icons (4 Normal + 4 Dark), Dynamic Island, and App Group extensions.",
+          "downloadURL": "https://github.com/Parbindersran/DownMergrPro-Releases/releases/download/v1.0.0/DownMergrPro-v1.0.0.ipa",
+          "size": 0,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups",
+          "com.apple.developer.networking.wifi-info"
+        ],
+        "privacy": {
+          "NSFaceIDUsageDescription": "Optional Face ID lock for DownMergr Pro, Files, and Private Browser tabs.",
+          "NSLocalNetworkUsageDescription": "Used to run the on-device Wi-Fi File Transfer Server portal.",
+          "NSUserNotificationsUsageDescription": "Optional notifications when background media downloads complete or finish SHA-256 verification."
+        }
+      }
+    }
+  ]
+}

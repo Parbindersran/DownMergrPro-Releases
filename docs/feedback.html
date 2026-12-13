@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DownMergr Pro — Support, Bug Reports &amp; Feature Requests</title>
+  <meta name="description" content="Submit questions, bug reports with screenshots, or feature requests for DownMergr Pro iOS, iPadOS, and Android." />
+  <link rel="icon" type="image/png" href="app-icon.png" />
+  <style>
+    :root {
+      --bg: #070b14;
+      --card: rgba(255, 255, 255, 0.06);
+      --border: rgba(255, 255, 255, 0.14);
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --sky: #0ea5e9;
+      --green: #10b981;
+      --amber: #f59e0b;
+      --rose: #f43f5e;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(900px 500px at 12% -10%, rgba(14, 165, 233, 0.25), transparent 60%),
+        radial-gradient(750px 450px at 88% 5%, rgba(16, 185, 129, 0.2), transparent 55%),
+        var(--bg);
+      line-height: 1.55;
+      min-height: 100vh;
+    }
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 28px 18px 64px; }
+    .topbar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px; gap: 12px; flex-wrap: wrap; }
+    .topbar a { color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 600; }
+    .topbar a:hover { color: var(--text); }
+    .topbar-right { display: flex; gap: 16px; flex-wrap: wrap; }
+    .hero { background: var(--card); border: 1px solid var(--border); border-radius: 24px; padding: 24px; margin-bottom: 20px; backdrop-filter: blur(16px); }
+    .hero h1 { margin: 0 0 6px; font-size: clamp(22px, 3.5vw, 30px); }
+    .sub { color: var(--muted); font-size: 14.5px; margin: 0; }
+    .layout { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 18px; }
+    @media (max-width: 840px) { .layout { grid-template-columns: 1fr; } }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 22px; padding: 22px; backdrop-filter: blur(16px); }
+    .card h2 { margin: 0 0 14px; font-size: 18px; display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+    .type-tabs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 14px; }
+    .type-btn { padding: 10px; border-radius: 12px; border: 1px solid var(--border); background: rgba(255, 255, 255, 0.04); color: var(--text); font-weight: 700; font-size: 13px; cursor: pointer; }
+    .type-btn.active { background: rgba(14, 165, 233, 0.22); border-color: rgba(56, 189, 248, 0.55); color: #e0f2fe; }
+    .row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 13px; }
+    @media (max-width: 520px) { .row-2 { grid-template-columns: 1fr; } }
+    label { display: block; font-size: 12.5px; font-weight: 600; color: var(--muted); margin-bottom: 6px; }
+    input, select, textarea { width: 100%; background: rgba(2, 6, 23, 0.55); border: 1px solid var(--border); border-radius: 12px; padding: 10px 12px; color: var(--text); font-family: inherit; font-size: 14px; outline: none; }
+    input:focus, select:focus, textarea:focus { border-color: var(--sky); }
+    textarea { min-height: 112px; resize: vertical; }
+    .field { margin-bottom: 13px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 12px 18px; border-radius: 14px; font-weight: 700; font-size: 14px; cursor: pointer; border: 1px solid var(--border); text-decoration: none; }
+    .btn-primary { flex: 1; min-width: 200px; background: linear-gradient(135deg, #0ea5e9, #0284c7); border-color: transparent; color: #fff; box-shadow: 0 10px 24px rgba(14, 165, 233, 0.28); }
+    .btn-secondary { background: rgba(255, 255, 255, 0.08); color: var(--text); }
+    .hint { font-size: 12px; color: var(--muted); margin-top: 10px; }
+    .ss-dropzone { border: 1.5px dashed rgba(56, 189, 248, 0.4); border-radius: 14px; padding: 14px; text-align: center; background: rgba(2, 6, 23, 0.42); cursor: pointer; transition: border-color 0.15s ease, background 0.15s ease; }
+    .ss-dropzone:hover, .ss-dropzone.dragover { border-color: var(--sky); background: rgba(14, 165, 233, 0.12); }
+    .ss-dropzone small { display: block; color: var(--muted); font-size: 12px; margin-top: 3px; }
+    .ss-thumbs { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px; }
+    .ss-thumb { position: relative; width: 84px; height: 84px; border-radius: 12px; overflow: hidden; border: 1px solid var(--border); background: #020617; }
+    .ss-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .ss-remove { position: absolute; top: 4px; right: 4px; width: 20px; height: 20px; border-radius: 999px; border: none; background: rgba(15, 23, 42, 0.85); color: #fff; font-size: 12px; font-weight: 700; cursor: pointer; line-height: 20px; text-align: center; }
+    .filter-pills { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 14px; }
+    .fpill { padding: 5px 11px; border-radius: 999px; font-size: 12px; font-weight: 700; border: 1px solid var(--border); background: rgba(255,255,255,0.04); color: var(--muted); cursor: pointer; }
+    .fpill.active { background: rgba(14, 165, 233, 0.22); border-color: rgba(56, 189, 248, 0.45); color: #e0f2fe; }
+    .issue-item { display: block; text-decoration: none; color: inherit; background: rgba(2, 6, 23, 0.48); border: 1px solid rgba(255,255,255,0.09); border-radius: 16px; padding: 13px 14px; margin-bottom: 10px; transition: border-color 0.14s ease; }
+    .issue-item:hover { border-color: rgba(56, 189, 248, 0.45); }
+    .issue-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 5px; }
+    .tag { font-size: 11px; font-weight: 700; padding: 2px 9px; border-radius: 999px; }
+    .tag-bug { background: rgba(244,63,94,0.2); color: #fda4af; }
+    .tag-feat { background: rgba(14,165,233,0.2); color: #7dd3fc; }
+    .tag-query { background: rgba(16,185,129,0.2); color: #6ee7b7; }
+    .status { font-size: 11px; font-weight: 700; color: var(--muted); }
+    .issue-title { font-weight: 700; font-size: 14px; margin-bottom: 4px; }
+    .issue-meta { font-size: 12px; color: var(--muted); display: flex; justify-content: space-between; }
+    .toast { margin-top: 12px; padding: 10px 13px; border-radius: 12px; background: rgba(16, 185, 129, 0.18); border: 1px solid rgba(52, 211, 153, 0.4); color: #6ee7b7; font-size: 13px; display: none; }
+    .humble-footer-card { margin-top: 22px; background: linear-gradient(135deg, rgba(251, 191, 36, 0.11), rgba(14, 165, 233, 0.12)); border: 1px solid rgba(251, 191, 36, 0.34); border-radius: 22px; padding: 20px 22px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; }
+    .btn-star { background: linear-gradient(135deg, #f59e0b, #d97706); color: #090d16; border-color: transparent; box-shadow: 0 10px 24px rgba(245, 158, 11, 0.25); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="topbar">
+      <a href="index.html">← Back to DownMergr Pro Downloads Portal</a>
+      <div class="topbar-right">
+        <a href="https://github.com/Parbindersran">👤 @Parbindersran Profile</a>
+        <a href="https://github.com/Parbindersran/DownMergrPro-Releases/issues">All Issues on GitHub ↗</a>
+        <a href="https://github.com/Parbindersran/DownMergrPro-Releases/stargazers">⭐ Star on GitHub</a>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <h1>DownMergr Pro Support, Bug Reports &amp; Feature Requests</h1>
+      <p class="sub">Found a bug on iOS, iPadOS, or Android, need help with Boost / background media / BitTorrent, or want a new feature? Submit your report below or browse community reports.</p>
+    </section>
+
+    <div class="layout">
+      <section class="card">
+        <h2>
+          <span>New Submission</span>
+          <span class="status" id="selectedBadge">✨ Feature Request</span>
+        </h2>
+
+        <div class="type-tabs">
+          <button type="button" class="type-btn" data-type="bug" onclick="setType('bug')">🐛 Bug Report</button>
+          <button type="button" class="type-btn active" data-type="feature" onclick="setType('feature')">✨ Feature Request</button>
+          <button type="button" class="type-btn" data-type="query" onclick="setType('query')">❓ Query / Help</button>
+        </div>
+
+        <div class="row-2">
+          <div>
+            <label for="platform">Platform</label>
+            <select id="platform">
+              <option value="iOS / iPadOS (.ipa)">iOS / iPadOS (.ipa)</option>
+              <option value="Android (.apk)">Android (.apk)</option>
+              <option value="Both iOS & Android">Both iOS &amp; Android</option>
+            </select>
+          </div>
+          <div>
+            <label for="version">App Version</label>
+            <select id="version">
+              <option value="v1.0.0">v1.0.0 (Latest)</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="device">Device Model &amp; OS Version (Optional)</label>
+          <input id="device" type="text" placeholder="e.g. iPhone 16 Pro • iOS 18.3  OR  iPad Pro • iPadOS 18" />
+        </div>
+
+        <div class="field">
+          <label for="title">Short Title</label>
+          <input id="title" type="text" placeholder="e.g. Add custom segment size slider for Boost mode" />
+        </div>
+
+        <div class="field">
+          <label for="details" id="detailsLabel">Describe the feature or improvement</label>
+          <textarea id="details" placeholder="Explain how it should work and where you want to see it..."></textarea>
+        </div>
+
+        <div class="field" id="stepsField" style="display:none;">
+          <label for="steps">Steps to Reproduce (for Bugs)</label>
+          <textarea id="steps" style="min-height:76px;" placeholder="1. Open DownMergr Pro...&#10;2. Start a Boost or .m3u8 download...&#10;3. Observe issue..."></textarea>
+        </div>
+
+        <div class="field">
+          <label>Screenshot Preview (Optional)</label>
+          <input id="ssInput" type="file" accept="image/*" multiple style="display:none;" onchange="handleFiles(this.files)" />
+          <div class="ss-dropzone" id="ssDropzone" onclick="document.getElementById('ssInput').click()">
+            <strong style="font-size:13px;">📷 Click to attach screenshot, drag &amp; drop, or paste (Ctrl+V)</strong>
+            <small>Optional PNG/JPG screenshot — drop or paste into the GitHub issue editor when it opens</small>
+          </div>
+          <div class="ss-thumbs" id="ssThumbs"></div>
+        </div>
+
+        <div class="actions">
+          <button type="button" class="btn btn-primary" onclick="submitToGitHub()">🚀 Submit Issue on GitHub</button>
+          <button type="button" class="btn btn-secondary" onclick="copyFormatted()">📋 Copy Report</button>
+        </div>
+
+        <div id="toast" class="toast"></div>
+
+        <div class="hint">
+          Clicking <strong>Submit Issue on GitHub</strong> opens a pre-filled report in <code>Parbindersran/DownMergrPro-Releases</code>. If you attached screenshot thumbnails above, simply drag or paste them into the GitHub box before submitting.
+        </div>
+      </section>
+
+      <aside class="card">
+        <h2>
+          <span>Community Tracker</span>
+          <span class="status" id="boardCount">Loading…</span>
+        </h2>
+
+        <div class="filter-pills">
+          <button type="button" class="fpill active" onclick="filterBoard('all', this)">All</button>
+          <button type="button" class="fpill" onclick="filterBoard('bug', this)">🐛 Bugs</button>
+          <button type="button" class="fpill" onclick="filterBoard('feature', this)">✨ Features</button>
+          <button type="button" class="fpill" onclick="filterBoard('query', this)">❓ Queries</button>
+        </div>
+
+        <div id="boardList">
+          <p class="sub" style="font-size:13px;">Loading recent reports from GitHub…</p>
+        </div>
+      </aside>
+    </div>
+
+    <section class="humble-footer-card">
+      <div>
+        <strong style="font-size:16px;">⭐ Support DownMergr Pro on GitHub</strong>
+        <p class="sub" style="margin-top:4px;">Your star helps others discover DownMergr Pro and supports ongoing updates across iOS, iPadOS &amp; Android.</p>
+      </div>
+      <a class="btn btn-star" href="https://github.com/Parbindersran/DownMergrPro-Releases/stargazers" target="_blank" rel="noopener">⭐ Star DownMergrPro-Releases</a>
+    </section>
+  </div>
+
+  <script>
+    let currentType = 'feature';
+    let attachedFiles = [];
+    let allIssues = [];
+    let activeFilter = 'all';
+
+    function setType(t) {
+      currentType = t;
+      document.querySelectorAll('.type-btn').forEach(b => b.classList.toggle('active', b.dataset.type === t));
+      const badge = document.getElementById('selectedBadge');
+      const steps = document.getElementById('stepsField');
+      const lbl = document.getElementById('detailsLabel');
+      if (t === 'bug') {
+        badge.textContent = '🐛 Bug Report';
+        steps.style.display = 'block';
+        lbl.textContent = 'What happened vs. what you expected?';
+      } else if (t === 'query') {
+        badge.textContent = '❓ Query / Help';
+        steps.style.display = 'none';
+        lbl.textContent = 'Ask your question or describe what you need help with';
+      } else {
+        badge.textContent = '✨ Feature Request';
+        steps.style.display = 'none';
+        lbl.textContent = 'Describe the feature or improvement';
+      }
+    }
+
+    const drop = document.getElementById('ssDropzone');
+    drop.addEventListener('dragover', e => { e.preventDefault(); drop.classList.add('dragover'); });
+    drop.addEventListener('dragleave', () => drop.classList.remove('dragover'));
+    drop.addEventListener('drop', e => {
+      e.preventDefault();
+      drop.classList.remove('dragover');
+      handleFiles(e.dataTransfer.files);
+    });
+    window.addEventListener('paste', e => {
+      const files = [...(e.clipboardData?.files || [])].filter(f => f.type.startsWith('image/'));
+      if (files.length) handleFiles(files);
+    });
+
+    function handleFiles(fileList) {
+      [...fileList].forEach(f => {
+        if (!f.type.startsWith('image/')) return;
+        attachedFiles.push(f);
+      });
+      renderThumbs();
+    }
+
+    function renderThumbs() {
+      const box = document.getElementById('ssThumbs');
+      box.innerHTML = '';
+      attachedFiles.forEach((f, i) => {
+        const div = document.createElement('div');
+        div.className = 'ss-thumb';
+        const img = document.createElement('img');
+        img.src = URL.createObjectURL(f);
+        const btn = document.createElement('button');
+        btn.className = 'ss-remove';
+        btn.type = 'button';
+        btn.textContent = '×';
+        btn.onclick = () => { attachedFiles.splice(i, 1); renderThumbs(); };
+        div.appendChild(img);
+        div.appendChild(btn);
+        box.appendChild(div);
+      });
+    }
+
+    function buildReport() {
+      const platform = document.getElementById('platform').value;
+      const version = document.getElementById('version').value;
+      const device = document.getElementById('device').value.trim() || 'Not specified';
+      const title = document.getElementById('title').value.trim() || 'Untitled feedback';
+      const details = document.getElementById('details').value.trim() || '_No details provided._';
+      const steps = document.getElementById('steps').value.trim();
+
+      let body = `**Platform:** ${platform}\n**App Version:** ${version}\n**Device / OS:** ${device}\n\n### Details\n${details}`;
+      if (currentType === 'bug' && steps) {
+        body += `\n\n### Steps to Reproduce\n${steps}`;
+      }
+      if (attachedFiles.length > 0) {
+        body += `\n\n### Screenshots\n_(Drag or paste ${attachedFiles.length} screenshot(s) here before submitting)_`;
+      }
+      return { title, body };
+    }
+
+    function submitToGitHub() {
+      const { title, body } = buildReport();
+      const labelMap = { bug: 'bug', feature: 'enhancement', query: 'question' };
+      const url = `https://github.com/Parbindersran/DownMergrPro-Releases/issues/new?labels=${labelMap[currentType]}&title=${encodeURIComponent('[' + currentType.toUpperCase() + '] ' + title)}&body=${encodeURIComponent(body)}`;
+      window.open(url, '_blank', 'noopener');
+      const toast = document.getElementById('toast');
+      toast.style.display = 'block';
+      toast.textContent = attachedFiles.length > 0
+        ? `Opened GitHub issue form! Drag or paste your ${attachedFiles.length} screenshot(s) into the GitHub box before submitting.`
+        : 'Opened pre-filled GitHub issue form in a new tab.';
+    }
+
+    function copyFormatted() {
+      const { title, body } = buildReport();
+      navigator.clipboard?.writeText(`# [${currentType.toUpperCase()}] ${title}\n\n${body}`);
+      const toast = document.getElementById('toast');
+      toast.style.display = 'block';
+      toast.textContent = 'Copied formatted report to clipboard!';
+    }
+
+    function categorizeIssue(issue) {
+      const names = (issue.labels || []).map(l => (l.name || '').toLowerCase());
+      const title = (issue.title || '').toLowerCase();
+      if (names.includes('bug') || title.includes('[bug]')) return 'bug';
+      if (names.includes('enhancement') || names.includes('feature') || title.includes('[feature]')) return 'feature';
+      if (names.includes('question') || title.includes('[query]')) return 'query';
+      return 'feature';
+    }
+
+    function filterBoard(cat, btn) {
+      activeFilter = cat;
+      document.querySelectorAll('.fpill').forEach(p => p.classList.remove('active'));
+      btn.classList.add('active');
+      renderBoard();
+    }
+
+    function renderBoard() {
+      const list = document.getElementById('boardList');
+      list.innerHTML = '';
+      const filtered = allIssues.filter(it => activeFilter === 'all' || it._cat === activeFilter);
+      if (filtered.length === 0) {
+        const empty = document.createElement('p');
+        empty.className = 'sub';
+        empty.style.fontSize = '13px';
+        empty.textContent = allIssues.length === 0
+          ? 'No reports yet — be the first to submit a feature request, bug report, or question!'
+          : 'No items match this filter yet.';
+        list.appendChild(empty);
+        return;
+      }
+      filtered.forEach(it => {
+        const a = document.createElement('a');
+        a.className = 'issue-item';
+        a.href = it.html_url;
+        a.target = '_blank';
+        a.rel = 'noopener';
+
+        const top = document.createElement('div');
+        top.className = 'issue-top';
+        const tag = document.createElement('span');
+        tag.className = 'tag ' + (it._cat === 'bug' ? 'tag-bug' : it._cat === 'query' ? 'tag-query' : 'tag-feat');
+        tag.textContent = it._cat === 'bug' ? '🐛 Bug Report' : it._cat === 'query' ? '❓ Query' : '✨ Feature Request';
+        const st = document.createElement('span');
+        st.className = 'status';
+        st.style.color = it.state === 'closed' ? '#6ee7b7' : '#94a3b8';
+        const plus = it.reactions && it.reactions['+1'] ? `👍 ${it.reactions['+1']} • ` : '';
+        st.textContent = plus + (it.state === 'closed' ? '✓ Closed / Resolved' : 'Open');
+        top.appendChild(tag);
+        top.appendChild(st);
+
+        const titleEl = document.createElement('div');
+        titleEl.className = 'issue-title';
+        titleEl.textContent = it.title;
+
+        const meta = document.createElement('div');
+        meta.className = 'issue-meta';
+        const leftMeta = document.createElement('span');
+        leftMeta.textContent = `#${it.number} • ${new Date(it.created_at).toLocaleDateString()}`;
+        const rightMeta = document.createElement('span');
+        rightMeta.textContent = `${it.comments} comments →`;
+        meta.appendChild(leftMeta);
+        meta.appendChild(rightMeta);
+
+        a.appendChild(top);
+        a.appendChild(titleEl);
+        a.appendChild(meta);
+        list.appendChild(a);
+      });
+    }
+
+    (async function loadIssues() {
+      const countEl = document.getElementById('boardCount');
+      try {
+        const res = await fetch('https://api.github.com/repos/Parbindersran/DownMergrPro-Releases/issues?state=all&per_page=15');
+        if (!res.ok) throw new Error('API error');
+        const data = await res.json();
+        allIssues = data.filter(i => !i.pull_request).map(i => ({ ...i, _cat: categorizeIssue(i) }));
+        countEl.textContent = `${allIssues.length} on GitHub`;
+        renderBoard();
+      } catch (_) {
+        countEl.textContent = 'View on GitHub';
+        document.getElementById('boardList').innerHTML = '<p class="sub" style="font-size:13px;">Open <a href="https://github.com/Parbindersran/DownMergrPro-Releases/issues" style="color:#7dd3fc;">GitHub Issues ↗</a> to view or comment on reports.</p>';
+      }
+    })();
+  </script>
+</body>
+</html>
