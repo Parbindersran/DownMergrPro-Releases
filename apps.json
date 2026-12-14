@@ -16,6 +16,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.0.2",
+          "date": "2026-12-14",
+          "localizedDescription": "v1.0.2 (Speed Merge Fix Release): Fixed dual NWPathMonitor(requiredInterfaceType:) so Cellular is detected alongside active Wi-Fi, added CDN 3xx redirect following, Content-Length/chunked HTTP/1.1 framing & HEAD Range fallback in BoostConnectionPool, added fine-grained work-stealing chunks + automatic Wi-Fi fallback when Cellular stalls, and wired 1 Hz live speed telemetry ticking.",
+          "downloadURL": "https://github.com/Parbindersran/DownMergrPro-Releases/releases/download/v1.0.2/DownMergrPro-v1.0.2.ipa",
+          "size": 18066331,
+          "sha256": "1be9e4f3d4331de889a3fe1973ab2f4c87897839fcc20041ba8f86c494be83c8",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.1",
           "date": "2026-12-13",
           "localizedDescription": "v1.0.1 (UI & File Manager Polish Release): Adds Floating Liquid Glass Tab Bar with smooth transitions, direct Files & Folders navigation without file-type pills, multi-select batch bars + Swipe-to-Delete in Downloads and Files, refined #000000 OLED Black surfaces across all screens/sheets, and permanent Data Details inside Settings.",
