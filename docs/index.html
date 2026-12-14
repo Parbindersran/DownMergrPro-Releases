@@ -193,29 +193,37 @@
     }
     .meta-table td:first-child { color: var(--muted); width: 140px; }
     .meta-table tr:last-child td { border-bottom: none; }
-    .icons-grid {
+    .screenshots-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
-      gap: 12px;
-      margin-top: 14px;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      margin-top: 16px;
     }
-    .icon-item {
-      background: rgba(0, 0, 0, 0.28);
+    .screenshot-item {
+      background: rgba(0, 0, 0, 0.34);
       border: 1px solid var(--border);
-      border-radius: 18px;
-      padding: 12px 8px;
+      border-radius: 20px;
+      padding: 12px;
       text-align: center;
+      text-decoration: none;
+      transition: transform 0.14s ease, border-color 0.14s ease;
     }
-    .icon-item img {
-      width: 68px;
-      height: 68px;
-      border-radius: 16px;
+    .screenshot-item:hover {
+      transform: translateY(-2px);
+      border-color: rgba(56, 189, 248, 0.45);
+    }
+    .screenshot-item img {
+      width: 100%;
+      max-width: 240px;
+      height: auto;
+      border-radius: 22px;
       display: block;
-      margin: 0 auto 8px;
-      border: 1px solid rgba(255, 255, 255, 0.14);
+      margin: 0 auto 10px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      box-shadow: 0 14px 28px rgba(0, 0, 0, 0.48);
     }
-    .icon-item strong { display: block; font-size: 12.5px; color: var(--text); }
-    .icon-item span { font-size: 11px; color: var(--muted); }
+    .screenshot-item strong { display: block; font-size: 13px; color: var(--text); }
+    .screenshot-item span { font-size: 11.5px; color: var(--muted); }
     .dl-pill {
       display: inline-block;
       padding: 2px 9px;
@@ -290,17 +298,39 @@
     </section>
 
     <section class="card" style="margin-top:22px;">
-      <h2>🎨 8 Selectable App Icons (4 Normal + 4 Dark)</h2>
-      <p style="margin:0;">Switch icons right inside <strong>Settings → Appearance &amp; Tabs → App Icons</strong> (no jailbreak needed).</p>
-      <div class="icons-grid">
-        <div class="icon-item"><img src="icons/normal-1-ocean.png" alt="Ocean Flow" /><strong>Ocean Flow</strong><span>Normal</span></div>
-        <div class="icon-item"><img src="icons/normal-2-emerald.png" alt="Emerald Mint" /><strong>Emerald Mint</strong><span>Normal</span></div>
-        <div class="icon-item"><img src="icons/normal-3-sunset.png" alt="Sunset Coral" /><strong>Sunset Coral</strong><span>Normal</span></div>
-        <div class="icon-item"><img src="icons/normal-4-silver.png" alt="Silver Frost" /><strong>Silver Frost</strong><span>Normal</span></div>
-        <div class="icon-item"><img src="icons/dark-1-obsidian.png" alt="Obsidian Blue" /><strong>Obsidian Blue</strong><span>Dark</span></div>
-        <div class="icon-item"><img src="icons/dark-2-midnight.png" alt="Midnight Iris" /><strong>Midnight Iris</strong><span>Dark</span></div>
-        <div class="icon-item"><img src="icons/dark-3-carbon.png" alt="Carbon Emerald" /><strong>Carbon Emerald</strong><span>Dark</span></div>
-        <div class="icon-item"><img src="icons/dark-4-stealth.png" alt="Stealth Mono" /><strong>Stealth Mono</strong><span>Dark</span></div>
+      <h2>📸 App Screenshots (v1.1.1 — iOS / iPadOS)</h2>
+      <p style="margin:0;">Captured directly on iOS Simulator from DownMergr Pro v1.1.1 (tap any screenshot to view full size).</p>
+      <div class="screenshots-grid">
+        <a class="screenshot-item" href="screenshots/01-downloads-home.png" target="_blank" rel="noopener">
+          <img src="screenshots/01-downloads-home.png" alt="Home &amp; Dual-Route Wi-Fi + Cellular Boost" />
+          <strong>Home &amp; Boost Merge</strong>
+          <span>Live Wi-Fi + Mobile Speeds &amp; Mini-Player</span>
+        </a>
+        <a class="screenshot-item" href="screenshots/02-transfer-inspector.png" target="_blank" rel="noopener">
+          <img src="screenshots/02-transfer-inspector.png" alt="Detailed Transfer Inspector" />
+          <strong>Transfer Inspector</strong>
+          <span>Thread Lanes, Graph &amp; W/M Split</span>
+        </a>
+        <a class="screenshot-item" href="screenshots/03-add-boost-sheet.png" target="_blank" rel="noopener">
+          <img src="screenshots/03-add-boost-sheet.png" alt="New Boost Download Sheet" />
+          <strong>New Boost Download</strong>
+          <span>Rename, 8–256 Threads &amp; Mobile Cap</span>
+        </a>
+        <a class="screenshot-item" href="screenshots/04-audio-player-glass.png" target="_blank" rel="noopener">
+          <img src="screenshots/04-audio-player-glass.png" alt="Full-Screen Liquid Glass Audio Player" />
+          <strong>Full-Screen Glass Player</strong>
+          <span>Cover Art, Codec Tags &amp; Glass Buttons</span>
+        </a>
+        <a class="screenshot-item" href="screenshots/05-files-folders.png" target="_blank" rel="noopener">
+          <img src="screenshots/05-files-folders.png" alt="Direct Files &amp; Folders Manager" />
+          <strong>Files &amp; Folders</strong>
+          <span>Clean Folder Navigation &amp; Quick Play</span>
+        </a>
+        <a class="screenshot-item" href="screenshots/06-settings-glass.png" target="_blank" rel="noopener">
+          <img src="screenshots/06-settings-glass.png" alt="Categorized Settings" />
+          <strong>Categorized Settings</strong>
+          <span>Unlimited MB Toggle &amp; Icon Badges</span>
+        </a>
       </div>
     </section>
 

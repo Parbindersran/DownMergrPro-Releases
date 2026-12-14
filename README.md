@@ -43,20 +43,18 @@
 
 ---
 
-## 🎨 Selectable App Icons (`4 Normal + 4 Dark`)
+## 📸 App Screenshots (`v1.1.1` — iOS / iPadOS)
 
 <table>
   <tr>
-    <td align="center" width="25%"><img src="assets/icons/normal-1-ocean.png" width="76" alt="Ocean Flow" /><br/><sub>Ocean Flow (Normal)</sub></td>
-    <td align="center" width="25%"><img src="assets/icons/normal-2-emerald.png" width="76" alt="Emerald Mint" /><br/><sub>Emerald Mint (Normal)</sub></td>
-    <td align="center" width="25%"><img src="assets/icons/normal-3-sunset.png" width="76" alt="Sunset Coral" /><br/><sub>Sunset Coral (Normal)</sub></td>
-    <td align="center" width="25%"><img src="assets/icons/normal-4-silver.png" width="76" alt="Silver Frost" /><br/><sub>Silver Frost (Normal)</sub></td>
+    <td align="center" width="33%"><img src="assets/screenshots/01-downloads-home.png" width="240" alt="Downloads & Dual-Route Wi-Fi + Mobile Boost" /><br/><sub><strong>Home &amp; Dual-Route Boost</strong><br/>Live Wi-Fi + Cellular Merge + Mini-Player</sub></td>
+    <td align="center" width="33%"><img src="assets/screenshots/02-transfer-inspector.png" width="240" alt="Detailed Transfer Inspector" /><br/><sub><strong>Transfer Inspector</strong><br/>Thread Lanes, Speed Graph &amp; W/M Split</sub></td>
+    <td align="center" width="33%"><img src="assets/screenshots/03-add-boost-sheet.png" width="240" alt="New Boost Download Sheet" /><br/><sub><strong>New Boost Download</strong><br/>Rename, Threads (8–256) &amp; Mobile Cap</sub></td>
   </tr>
   <tr>
-    <td align="center" width="25%"><img src="assets/icons/dark-1-obsidian.png" width="76" alt="Obsidian Blue" /><br/><sub>Obsidian Blue (Dark)</sub></td>
-    <td align="center" width="25%"><img src="assets/icons/dark-2-midnight.png" width="76" alt="Midnight Iris" /><br/><sub>Midnight Iris (Dark)</sub></td>
-    <td align="center" width="25%"><img src="assets/icons/dark-3-carbon.png" width="76" alt="Carbon Emerald" /><br/><sub>Carbon Emerald (Dark)</sub></td>
-    <td align="center" width="25%"><img src="assets/icons/dark-4-stealth.png" width="76" alt="Stealth Mono" /><br/><sub>Stealth Mono (Dark)</sub></td>
+    <td align="center" width="33%"><img src="assets/screenshots/04-audio-player-glass.png" width="240" alt="Full-Screen Liquid Glass Audio Player" /><br/><sub><strong>Full-Screen Glass Player</strong><br/>Cover Art, Technical Tags &amp; Glass Controls</sub></td>
+    <td align="center" width="33%"><img src="assets/screenshots/05-files-folders.png" width="240" alt="Direct Files & Folders Manager" /><br/><sub><strong>Files &amp; Folders</strong><br/>Clean Folder Drill-Down &amp; Quick Actions</sub></td>
+    <td align="center" width="33%"><img src="assets/screenshots/06-settings-glass.png" width="240" alt="Categorized Settings" /><br/><sub><strong>Categorized Settings</strong><br/>Searchable Controls &amp; Per-Setting Icons</sub></td>
   </tr>
 </table>
 
