@@ -16,6 +16,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.1.1",
+          "date": "2026-12-14",
+          "localizedDescription": "v1.1.1 (Dual-Radio Merge & Full-Screen Glass Player): Fixed iOS Cellular wake alongside Wi-Fi (NWPathMonitor .requiresConnection + cellular socket pinning) so Boost merges Wi-Fi + Mobile Data simultaneously, bidirectional Wi-Fi <-> Mobile failover + live W+M speed separation, App Group container guards for free-cert sideloading without TrollStore, Swift 6 cover-art XPC crash fix, and full-screen Liquid Glass Audio Player (player style configured in Settings).",
+          "downloadURL": "https://github.com/Parbindersran/DownMergrPro-Releases/releases/download/v1.1.1/DownMergrPro-v1.1.1.ipa",
+          "size": 18448057,
+          "sha256": "981f03510c80e10866559fba03cf6405264fa1fd1e15e6133dcf6c034be475e7",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.1.0",
           "date": "2026-12-14",
           "localizedDescription": "v1.1.0 (Major Upgrade): Liquid Glass Add Download (Rename + Threads + per-job Mobile MB Cap prompt when Unlimited MB Data is unticked), Wi-Fi vs Mobile Data route isolation across Boost & Simple HTTP (ALPN + NWPathMonitor), persistent queue & race-free Boost checkpoints across restarts, Detailed Transfer Inspector (copyable link, per-thread grid, throughput chart, avg/max speeds), .parts/.dualLane/.compactRing bar fixes, Welcome & What's New screen, Embedded Album Art & Video Thumbnails + Playlists/Queue/Metadata Editor, full Lock Screen/Notification Center scrubbing controls, Ad + Pop-up Shield + History & Bookmarks browser, Swipe-to-Pin/Off Mini-Player, & Searchable Settings.",
