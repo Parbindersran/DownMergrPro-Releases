@@ -16,6 +16,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.1.0",
+          "date": "2026-12-14",
+          "localizedDescription": "v1.1.0 (Major Upgrade): Liquid Glass Add Download (Rename + Threads + per-job Mobile MB Cap prompt when Unlimited MB Data is unticked), Wi-Fi vs Mobile Data route isolation across Boost & Simple HTTP (ALPN + NWPathMonitor), persistent queue & race-free Boost checkpoints across restarts, Detailed Transfer Inspector (copyable link, per-thread grid, throughput chart, avg/max speeds), .parts/.dualLane/.compactRing bar fixes, Welcome & What's New screen, Embedded Album Art & Video Thumbnails + Playlists/Queue/Metadata Editor, full Lock Screen/Notification Center scrubbing controls, Ad + Pop-up Shield + History & Bookmarks browser, Swipe-to-Pin/Off Mini-Player, & Searchable Settings.",
+          "downloadURL": "https://github.com/Parbindersran/DownMergrPro-Releases/releases/download/v1.1.0/DownMergrPro-v1.1.0.ipa",
+          "size": 18430847,
+          "sha256": "b88ae4571792e5f6bb991b3cc9f880bd102a69f4ab0be6bc426d44d202521275",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.2",
           "date": "2026-12-14",
           "localizedDescription": "v1.0.2 (Speed Merge Fix Release): Fixed dual NWPathMonitor(requiredInterfaceType:) so Cellular is detected alongside active Wi-Fi, added CDN 3xx redirect following, Content-Length/chunked HTTP/1.1 framing & HEAD Range fallback in BoostConnectionPool, added fine-grained work-stealing chunks + automatic Wi-Fi fallback when Cellular stalls, and wired 1 Hz live speed telemetry ticking.",
