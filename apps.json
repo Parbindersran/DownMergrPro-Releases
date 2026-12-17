@@ -24,6 +24,15 @@
       ],
       "versions": [
         {
+          "version": "1.4.0",
+          "date": "2026-12-18",
+          "localizedDescription": "v1.4.0 (Build 8 — 120Hz FPS, Crash-Free Save, nPlayer HUD & Cache Cleaner): Fixed large-download completion/save crashes (autoreleasepool SHA-256, zero duplicate hashing, safe external Files NSFileCoordinator + background assertion, throttled media inspection), stalled-speed EMA decay to 0, 5 swipeable Network Speed Dashboard card styles, color-wise Wi-Fi vs Cellular progress bars across all styles, nPlayer-inspired Video HUD with PiP + Rotation Lock (without ±10s buttons), enhanced Prism Glass player + 3D Overlap Deck & Spatial Half-Overlap Settings themes, Cache & Temp size readout + Clear buttons in Settings, foreground/in-app notifications for Completed & Paused downloads, Files sort/move/refresh, DOM video sniffer, MIT/MPL-2.0 filter converter, and 120Hz ProMotion optimizations.",
+          "downloadURL": "https://github.com/Parbindersran/DownMergrPro-Releases/releases/download/v1.4.0/DownMergrPro-v1.4.0.ipa",
+          "size": 22673523,
+          "sha256": "b77897ed4c90d423ef0fad1998921039843fd2931218c5b3bc7494e377b3f69a",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.1.1",
           "date": "2026-12-14",
           "localizedDescription": "v1.1.1 (Dual-Radio Merge & Full-Screen Glass Player): Fixed iOS Cellular wake alongside Wi-Fi (NWPathMonitor .requiresConnection + cellular socket pinning) so Boost merges Wi-Fi + Mobile Data simultaneously, bidirectional Wi-Fi <-> Mobile failover + live W+M speed separation, App Group container guards for free-cert sideloading without TrollStore, Swift 6 cover-art XPC crash fix, and full-screen Liquid Glass Audio Player (player style configured in Settings).",
