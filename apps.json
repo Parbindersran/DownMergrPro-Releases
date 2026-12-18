@@ -24,6 +24,16 @@
       ],
       "versions": [
         {
+          "version": "1.5.0",
+          "buildVersion": "9",
+          "date": "2026-12-18",
+          "localizedDescription": "v1.5.0 (Build 9 — Major UX, Media Players, Adblocker & Power Upgrades): Auto-open magnet links and .torrent files into the pre-filled Torrent sheet (files & sequential toggle), fixed WebKit third-party url-filter adblocker + native host-set blocker + live filter update progress, fixed Video Player KVO playback + codec fallback + 4s auto-fade HUD + Sleep Timer + Next/Prev folder playback + Lock Screen thumbnail, fixed Music Player cover-art bounds & removed ±10s seek buttons, tap-anywhere & drag seek bars on Video, Music & Mini-Player, 6 customizable Tab Bar styles with live Settings previews, Apple-Settings category hub with live previews for all themes/graphs/players/notifications, 4 selectable Notification styles synced with selected Download Progress Bar style, dt-bucketed EMA + accurate download ETA, pre-download Insufficient Storage & Duplicate checks, upgraded Safari Extension (auto-detect/fetch/XHR sniffer, batch popup & context menus), in-app Check for Updates + Files NEW badges, Pause All / Resume All / Clear Downloaded, Refresh Expired URL, OLED Dark-Page browser mode, Visual Storage Breakdown bar, and 1-tap JSON Backup & Restore.",
+          "downloadURL": "https://github.com/Parbindersran/DownMergrPro-Releases/releases/download/v1.5.0/DownMergrPro-v1.5.0.ipa",
+          "size": 23031631,
+          "sha256": "192fca1ed55efda88c8808f60a240e968e21d301898452662abeb318106f88c7",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.4.0",
           "date": "2026-12-18",
           "localizedDescription": "v1.4.0 (Build 8 — 120Hz FPS, Crash-Free Save, nPlayer HUD & Cache Cleaner): Fixed large-download completion/save crashes (autoreleasepool SHA-256, zero duplicate hashing, safe external Files NSFileCoordinator + background assertion, throttled media inspection), stalled-speed EMA decay to 0, 5 swipeable Network Speed Dashboard card styles, color-wise Wi-Fi vs Cellular progress bars across all styles, nPlayer-inspired Video HUD with PiP + Rotation Lock (without ±10s buttons), enhanced Prism Glass player + 3D Overlap Deck & Spatial Half-Overlap Settings themes, Cache & Temp size readout + Clear buttons in Settings, foreground/in-app notifications for Completed & Paused downloads, Files sort/move/refresh, DOM video sniffer, MIT/MPL-2.0 filter converter, and 120Hz ProMotion optimizations.",
