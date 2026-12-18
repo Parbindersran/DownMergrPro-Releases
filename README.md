@@ -33,13 +33,13 @@
 
 ## ✨ Key Features
 
-- **⚡ Dual-Route Boost & Multi-Mirror HTTP (`8–256` Threads):** Merges Wi-Fi and Mobile Data simultaneously (`Wi-Fi + Cellular → Combined Speed`) with work-stealing chunks, `ETag` & SHA-256 verification, single-confirm start (`Boost` vs `Simple`), and **"I Have Unlimited MB Data"** toggle in Settings to start Boost instantly without asking cellular permission.
-- **🌙 True Background Media Downloading:** Background-capable `URLSession`, `.m3u8` / DASH background segment downloading (`AVAssetDownloadURLSession` + `BGTaskScheduler`), and Boost background byte-range handoff on iOS/iPadOS; persistent Foreground Service (`DATA_SYNC`) on Android.
-- **🧲 BitTorrent & Magnet (`libtorrent`):** `.torrent` file tree picking, sequential piece streaming, custom tracker injection, piece checkpoint resume, and configurable seeding rules.
-- **🛡 Shield Blocker Browser & Sniffer:** Multi-tab WebView with on-device content blocking, runtime filter updater, header-forwarding downloads (`Cookie`, `User-Agent`, `Referer`), and `.m3u8` / DASH stream sniffer.
-- **🎵 Dedicated Media Tab (5 Music Styles + Advanced Video Player):** Choose from **Prism Glass**, **Pulse Dark**, **Wave Stream**, **Theater Stage**, and **Minimal Clean** with 10-band EQ, `.lrc` lyrics, Hi-Res FLAC/ALAC/OPUS playback, plus gesture HUD video player with Picture-in-Picture and subtitle sync.
-- **🗂 Direct Files, Folders, Zip & Wi-Fi Server:** Clean folder drill-down without file-type clutter, multi-select batch bar, Swipe-to-Delete (`allowsFullSwipe`), submenu `.zip` compression, `ZIP`/`7z`/`RAR`/`TAR.GZ` extraction, and browser Wi-Fi file server.
-- **🎨 Floating Liquid Glass + Comfortable OLED Black UI:** Pure `#000000` **OLED Black** mode across all tabs & sheets, `4` accent palettes, **Dynamic Island** & Lock Screen Live Activities, customizable tab positions, Data Details permanently in Settings, and **8 App Icons (4 Normal + 4 Dark)**.
+- **⚡ Dual-Route Boost & Smart Pre-Flight (`8–256` Threads):** Merges Wi-Fi and Mobile Data simultaneously (`Wi-Fi + Cellular → Combined Speed`) with smooth `dt`-bucketed speed & ETA telemetry, pre-download Insufficient Storage & Duplicate checks, Pause All / Resume All / Clear Downloaded quick actions, Refresh Expired URL (preserving chunks), and **"I Have Unlimited MB Data"** instant Boost.
+- **🌙 True Background Media & Safari Auto-Detector:** Background `URLSession`, `.m3u8` / DASH background segment merging (`AVAssetDownloadURLSession` + `BGTaskScheduler`), Keep Screen Awake toggle, and an upgraded **Safari Helper** Web Extension (fetch/XHR media sniffer, batch multi-select popup & context menus).
+- **🧲 Auto-Open Torrents & Magnets (`libtorrent`):** Tapping `magnet:` links or `.torrent` files from Safari, Share Sheet, or Files automatically opens the pre-filled **New Download** sheet with file tree picking, sequential streaming toggle, custom trackers & seeding controls.
+- **🛡 Fixed Shield Blocker Browser & OLED Dark-Page:** Third-party `url-filter` WebKit rules + fast O(1) native host-set blocking, live filter-list update progress, **OLED Dark-Page Mode** CSS toggle, 1-tap **Clear Cookies & Site Data**, header forwarding (`Cookie`, `User-Agent`, `Referer`), and `.m3u8` / DASH sniffer.
+- **🎵 7 Music Styles & nPlayer Video HUD:** Choose from **Prism Glass**, **3D Overlap Deck**, **Spatial Half-Overlap**, **Pulse Dark**, **Wave Stream**, **Theater Stage**, and **Minimal Clean** with tap-anywhere seekable bars (Music, Video & Mini-Player), cover-art safe full-screen layout, 10-band EQ, `.lrc` lyrics, Hi-Res FLAC/ALAC/OPUS playback, plus KVO-monitored Video Player with 4s auto-fade HUD, PiP, Rotation Lock, Sleep Timer (`15/30/60m`), and Next/Prev Folder playback.
+- **🗂 Direct Files, NEW Badges, Backup & Storage Visual:** Clean folder drill-down with **NEW** unseen badges, tap-to-open `.torrent` files, `ZIP`/`7z`/`RAR`/`TAR.GZ` archives, Wi-Fi File Server, Visual Storage Breakdown bar, **1-Tap JSON Backup & Restore**, and an in-app Update Checker.
+- **🎨 Category-Wise Settings, 6 Tab Styles & Previews:** Apple-Settings category hub with live previews for all Themes, Accents, **6 Tab Bar Styles** (`Floating Glass`, `Dynamic Island`, `Edge Dock`, `Gradient`, `Minimal Dots`, `Spatial Bubble`), **4 Notification Styles** synced to your Download Progress Bar, and **8 App Icons (4 Normal + 4 Dark)**.
 
 ---
 
@@ -47,14 +47,14 @@
 
 <table>
   <tr>
-    <td align="center" width="33%"><img src="assets/screenshots/01-downloads-home.png" width="240" alt="Downloads & Dual-Route Wi-Fi + Mobile Boost" /><br/><sub><strong>Home &amp; Dual-Route Boost</strong><br/>Live Wi-Fi + Cellular Merge + Mini-Player</sub></td>
-    <td align="center" width="33%"><img src="assets/screenshots/02-transfer-inspector.png" width="240" alt="Detailed Transfer Inspector" /><br/><sub><strong>Transfer Inspector</strong><br/>Thread Lanes, Speed Graph &amp; W/M Split</sub></td>
-    <td align="center" width="33%"><img src="assets/screenshots/03-add-boost-sheet.png" width="240" alt="New Boost Download Sheet" /><br/><sub><strong>New Boost Download</strong><br/>Rename, Threads (8–256) &amp; Mobile Cap</sub></td>
+    <td align="center" width="33%"><img src="assets/screenshots/01-downloads-home.png" width="240" alt="Downloads & Dual-Route Wi-Fi + Mobile Boost" /><br/><sub><strong>Home &amp; Dual-Route Boost</strong><br/>Quick Actions, Live W+M Merge &amp; Files NEW Badge</sub></td>
+    <td align="center" width="33%"><img src="assets/screenshots/02-transfer-inspector.png" width="240" alt="Detailed Transfer Inspector" /><br/><sub><strong>Transfer Inspector</strong><br/>16 Thread Lanes, Throughput Graph &amp; W/M Split</sub></td>
+    <td align="center" width="33%"><img src="assets/screenshots/03-add-boost-sheet.png" width="240" alt="New Boost & Magnet Sheet" /><br/><sub><strong>Auto-Open Magnet &amp; Pre-Flight</strong><br/>Threads (8–256), Sequential Toggle &amp; Free Space Check</sub></td>
   </tr>
   <tr>
-    <td align="center" width="33%"><img src="assets/screenshots/04-audio-player-glass.png" width="240" alt="Full-Screen Liquid Glass Audio Player" /><br/><sub><strong>Full-Screen Glass Player</strong><br/>Cover Art, Technical Tags &amp; Glass Controls</sub></td>
-    <td align="center" width="33%"><img src="assets/screenshots/05-files-folders.png" width="240" alt="Direct Files & Folders Manager" /><br/><sub><strong>Files &amp; Folders</strong><br/>Clean Folder Drill-Down &amp; Quick Actions</sub></td>
-    <td align="center" width="33%"><img src="assets/screenshots/06-settings-glass.png" width="240" alt="Categorized Settings" /><br/><sub><strong>Categorized Settings</strong><br/>Searchable Controls &amp; Per-Setting Icons</sub></td>
+    <td align="center" width="33%"><img src="assets/screenshots/04-audio-player-glass.png" width="240" alt="Full-Screen Liquid Glass Audio Player" /><br/><sub><strong>Full-Screen Glass Player</strong><br/>Safe Cover-Art Layout, Seekable Bar &amp; Clean Transport</sub></td>
+    <td align="center" width="33%"><img src="assets/screenshots/05-files-folders.png" width="240" alt="Direct Files & Folders Manager" /><br/><sub><strong>Files, Torrents &amp; NEW Badges</strong><br/>Tap-to-Open .torrent, Folder Drill-Down &amp; Quick Play</sub></td>
+    <td align="center" width="33%"><img src="assets/screenshots/06-settings-glass.png" width="240" alt="Category-Wise Settings Hub" /><br/><sub><strong>Category-Wise Settings Hub</strong><br/>Live Visual Previews, Backup &amp; Storage Breakdown</sub></td>
   </tr>
 </table>
 
