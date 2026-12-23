@@ -1,13 +1,13 @@
 <div align="center">
   <img src="assets/app-icon.png" alt="DownMergr Pro App Icon" width="110" height="110" />
   <h1>DownMergr Pro — iOS, iPadOS &amp; Android</h1>
-  <p><strong>Dual-Route Wi-Fi + Cellular Boost Downloader (8–256 Threads), Background Media &amp; <code>.m3u8</code> Merger, BitTorrent Client, Shield Browser &amp; All-Format Media Player</strong></p>
+  <p><strong>Dual-Route Wi-Fi + Cellular Boost Downloader (8–256 Threads), Background Media &amp; <code>.m3u8</code> Merger, BitTorrent Client, Shield 2.0 Browser &amp; Pro Universal Media Player</strong></p>
   <p>
     <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases">
-      <img src="https://img.shields.io/badge/iOS%20%2F%20iPadOS-v1.6.1%20(.ipa)-0EA5E9?style=for-the-badge&logo=apple&logoColor=white" alt="iOS v1.6.1" />
+      <img src="https://img.shields.io/badge/iOS%20%2F%20iPadOS-v1.7.0%20(.ipa)-0EA5E9?style=for-the-badge&logo=apple&logoColor=white" alt="iOS v1.7.0" />
     </a>
     <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases">
-      <img src="https://img.shields.io/badge/Android%20%2F%20iOS-v1.0.1%20(.apk%20%2F%20.ipa)-10B981?style=for-the-badge&logo=android&logoColor=white" alt="Android v1.0.1" />
+      <img src="https://img.shields.io/badge/Android-v1.7.0%20(.apk)-10B981?style=for-the-badge&logo=android&logoColor=white" alt="Android v1.7.0" />
     </a>
     <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases">
       <img src="https://img.shields.io/github/downloads/Parbindersran/DownMergrPro-Releases/total?style=for-the-badge&color=06B6D4&label=Total%20Downloads" alt="Total Downloads" />
@@ -27,23 +27,21 @@
 
 > **⭐ Support DownMergr Pro:** Built solo by [**Parbinder Singh Sran (@Parbindersran)**](https://github.com/Parbindersran) with zero ads, zero subscriptions, and 100% on-device privacy. If it speeds up your downloads or saves you time, please consider giving this repo a [**Star on GitHub**](https://github.com/Parbindersran/DownMergrPro-Releases/stargazers)! Have a bug, query, or idea? [**Submit feedback on our portal**](https://parbindersran.github.io/DownMergrPro-Releases/feedback.html).
 
-> **Note:** This public repository hosts releases, GitHub Pages, the AltStore/SideStore `apps.json` feed, and community feedback. Application source code is maintained privately.
+> **Note:** This public repository hosts releases, GitHub Pages, the AltStore/SideStore `apps.json` feed, and community feedback.
 
 ---
 
-## ✨ Key Features
+## ✨ What's New in v1.7.0 (iOS, iPadOS &amp; Android)
 
-- **⚡ Server Filename Auto-Buffer, Adaptive Auto Threads & Integrity:** Automatic `HEAD` → `Range: bytes=0-0` filename detection (`Content-Disposition` `filename*=` / `filename=` + redirects) right inside the New Download menu, `Auto` threads default + `429`/`503` backoff, strict `206`/EOF validation, inline Boost thread-lane peek, interactive starter launcher, and silent Delete with **Delete Data** vs **Keep File** prompts.
-- **🌙 True Background Media & Safari Magnet Fix:** Background `URLSession`, `.m3u8` / DASH background segment merging (`AVAssetDownloadURLSession` + `BGTaskScheduler`), Keep Screen Awake toggle, and upgraded **Safari Helper** Web Extension (`magnet:` link interception + cold-start URL sheet launch, fetch/XHR sniffer & batch popup).
-- **🧲 Pure-Swift BitTorrent & Magnets (`TorrentEngine`):** Built-in DHT/PEX/LSD swarm downloads, BEP-9 magnet metadata prefetch, live **Swarm Inspector**, `.torrent` file tree picking, sequential piece streaming, custom trackers & seeding controls.
-- **🛡 Fixed Shield Blocker Browser & OLED Dark-Page:** Third-party `url-filter` WebKit rules + fast O(1) native host-set blocking, live filter-list update progress, **OLED Dark-Page Mode** CSS toggle, 1-tap **Clear Cookies & Site Data**, header forwarding (`Cookie`, `User-Agent`, `Referer`), and `.m3u8` / DASH sniffer.
-- **🎵 7 Music Styles, Dual Video/Music Mini-Player & Dolby/HDR VLC Player:** Hybrid `AVPlayer` + `MobileVLCKit` (`MKV`, `Dolby`/`EAC3`/`AC3`, `DTS`, `HDR`), Night Volume Boost (`200%`), hold-only `2.0x` speed + auto-fading Lock pill, unified Video & Music `MiniPlayerBar` with Minimize button & source swap pill, `.lrc`/`.srt`/`.ass` controls, live PCM audio spectrum, and Crossfade DSP presets.
-- **🗂 Per-File Thumbnails, 4 View Modes, 5 Sorts & Breadcrumbs:** Cached thumbnails across Videos/Audio/Images/PDFs, **List / Compact / 2-Col Grid / 3-Col Gallery** + **Date / Name / Size / Kind / Extension** persisted sorting, type filter chips, tappable folder breadcrumbs, **NEW** badges, `ZIP`/`7z`/`RAR`/`TAR.GZ` archives, Wi-Fi File Server, Visual Storage Breakdown, and **1-Tap JSON Backup & Restore**.
-- **🎨 Category-Wise Settings, 6 Tab Styles & Previews:** Apple-Settings category hub with live previews for all Themes, Accents, **6 Tab Bar Styles** (`Floating Glass`, `Dynamic Island`, `Edge Dock`, `Gradient`, `Minimal Dots`, `Spatial Bubble`), **4 Notification Styles** synced to your Download Progress Bar, and **8 App Icons (4 Normal + 4 Dark)**.
+- **⚡ Rock-Solid Pause → Resume Progress & Dual-Route Boost:** Fixed pause/resume checkpoint flooring across HTTP & BitTorrent, added 4-attempt transient chunk recovery, server filename auto-detection (`Content-Disposition` `filename*=` / `filename=`), adaptive Auto Threads (`8–256`), and live W/M speed telemetry.
+- **🌐 Modern Browser &amp; Shield 2.0:** Automatic session tab restoration on launch, configurable Homepage (`Start Page`, `Search Engine Home`, `Custom Website`) &amp; 6 selectable Search Engines, **Shield 2.0** (per-site pause, cosmetic ad hiding, cookie banner suppression, URL tracking parameter stripping, live filter sync), **Background Media Playback** with in-page ad skipping, **Clean Reader Mode**, **Find in Page**, and **HLS `.m3u8` Quality Grabber** with one-tap ad-free in-app playback.
+- **🎬 Basic-First + Tabbed Studio Audio &amp; Video Players:** Safe-area full-screen Video &amp; Music players with distraction-free basic controls, tabbed Studio drawers (`Audio` / `Subtitles` / `Tools` &amp; `Queue` / `EQ` / `Lyrics` / `Tools`), `Continue Watching` resume shelf, hold-only `2.0x` gesture speed, `Pro Universal` codec engine, Picture-in-Picture, Night Volume Boost (`200%`), and unified Video/Music Mini-Player.
+- **🗂 Thumbnails, Folder Color Tags &amp; Recents:** Cached media/photo/PDF thumbnails, 4 view modes &amp; 5 persisted sorts, **Recents** shelf, Folder Color Tags, Archive Zip/Extract tools, Wi-Fi LAN File Server, and **Save to Photos/Gallery &amp; Files/Downloads**.
+- **🎨 Polish Across Settings &amp; Navigation:** Quick speed presets (`Max Speed`, `Balanced`, `Battery Saver`), searchable category Settings hub with live visual previews (`6 Tab Bar Styles`, `4 Notification Styles` synced to Progress Bars, `4 Graph Styles`, `7 Music Player Styles`), and Biometric App Lock.
 
 ---
 
-## 📸 App Screenshots (`v1.5.0` — iOS / iPadOS)
+## 📸 App Screenshots (iOS / iPadOS)
 
 <table>
   <tr>
@@ -68,6 +66,6 @@ Paste this URL in **AltStore** or **SideStore** (`Sources → +`):
 https://raw.githubusercontent.com/Parbindersran/DownMergrPro-Releases/main/apps.json
 ```
 
-### Sideload Options
-- **TrollStore / Paid Developer Certificate:** Install the signed `.ipa` directly from [GitHub Releases](https://github.com/Parbindersran/DownMergrPro-Releases/releases) with full `group.com.parbindersran.DownMergr` App Group, `DownMergrShareExtension`, `DownMergrSafariExtension`, `BGTaskScheduler`, and `ActivityKit` Live Activities support.
-- **Android (`API 29+`, `arm64-v8a` / `x86_64`):** Native `.apk` builds are published alongside iOS `.ipa` releases on the [Releases page](https://github.com/Parbindersran/DownMergrPro-Releases/releases).
+### Direct Downloads
+- **iOS / iPadOS (`.ipa`):** Download `DownMergrPro-v1.7.0.ipa` from [GitHub Releases](https://github.com/Parbindersran/DownMergrPro-Releases/releases) for TrollStore, AltStore, SideStore, or developer certificate signing.
+- **Android (`API 24+`, `.apk`):** Download `DownMergrPro-v1.7.0.apk` directly from [GitHub Releases](https://github.com/Parbindersran/DownMergrPro-Releases/releases).
