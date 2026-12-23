@@ -24,6 +24,16 @@
       ],
       "versions": [
         {
+          "version": "1.6.0",
+          "buildVersion": "10",
+          "date": "2026-12-23",
+          "localizedDescription": "v1.6.0 (Build 10 — BitTorrent Engine, Range Integrity, Auto Threads & Dolby/HDR VLC Player): Built pure-Swift TorrentEngine + live Swarm Inspector, fixed Safari magnet interception & cold-start sheet handoff, removed HTTP Boost Threads for torrents, enabled adaptive Auto Threads by default with HTTP 429/503 backoff, eliminated ~90% premature completion corruption via strict 206 Range/EOF & staged byte verification, smoothed Downloads speed/ETA cadence (~0.85s) with compact Hero & search/sort, added hybrid AVPlayer + MobileVLCKit (MKV/Dolby/HDR/DTS) + Night Volume Boost + .lrc/.srt/.ass controls + live PCM audio spectrum + crossfade DSP presets, fixed icon-anchored active download badges across all 6 tab styles, and added silent Delete with Delete Data vs Keep File prompts.",
+          "downloadURL": "https://github.com/Parbindersran/DownMergrPro-Releases/releases/download/v1.6.0/DownMergrPro-v1.6.0.ipa",
+          "size": 69502422,
+          "sha256": "d08b39e385ecfcb8a7d719a1966d31f0c674f04efd211b691a4a8930519a7594",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.5.0",
           "buildVersion": "9",
           "date": "2026-12-18",
