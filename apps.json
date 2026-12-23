@@ -24,6 +24,16 @@
       ],
       "versions": [
         {
+          "version": "1.6.1",
+          "buildVersion": "11",
+          "date": "2026-12-23",
+          "localizedDescription": "v1.6.1 (Build 11 — Filename Auto-Buffer, Music Crash Fix, Dual Video/Music Mini-Player & Files Thumbnails/Views/Sorts): Added HEAD + Range server Content-Disposition filename auto-buffer probe & engine sync, fixed AudioPlayerEngine Swift 6 CoreAudio tap crash + folder-sorted audio queueing, added dual Video + Music MiniPlayerBar with Minimize button and source swap pill, fixed hold-only 2.0x speed gesture + 2.5s auto-fade Lock pill, upgraded Files with async Video/Audio/Photo/PDF thumbnails, 4 view modes (List, Compact, 2-Col Grid, 3-Col Gallery), 5 persisted sorts (Date, Name, Size, Kind, Extension), type chips, breadcrumbs, and Downloads quick launcher + inline thread peek.",
+          "downloadURL": "https://github.com/Parbindersran/DownMergrPro-Releases/releases/download/v1.6.1/DownMergrPro-v1.6.1.ipa",
+          "size": 69656226,
+          "sha256": "7bc9d8df29fb1fa5dfd1e024cabff22d308f24433f36031072992c1723f3708e",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.6.0",
           "buildVersion": "10",
           "date": "2026-12-23",

@@ -4,7 +4,7 @@
   <p><strong>Dual-Route Wi-Fi + Cellular Boost Downloader (8–256 Threads), Background Media &amp; <code>.m3u8</code> Merger, BitTorrent Client, Shield Browser &amp; All-Format Media Player</strong></p>
   <p>
     <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases">
-      <img src="https://img.shields.io/badge/iOS%20%2F%20iPadOS-v1.6.0%20(.ipa)-0EA5E9?style=for-the-badge&logo=apple&logoColor=white" alt="iOS v1.6.0" />
+      <img src="https://img.shields.io/badge/iOS%20%2F%20iPadOS-v1.6.1%20(.ipa)-0EA5E9?style=for-the-badge&logo=apple&logoColor=white" alt="iOS v1.6.1" />
     </a>
     <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases">
       <img src="https://img.shields.io/badge/Android%20%2F%20iOS-v1.0.1%20(.apk%20%2F%20.ipa)-10B981?style=for-the-badge&logo=android&logoColor=white" alt="Android v1.0.1" />
@@ -33,12 +33,12 @@
 
 ## ✨ Key Features
 
-- **⚡ Adaptive Auto Threads & Strict Integrity:** `Auto` threads enabled by default (scales by size & Wi-Fi + Cellular route) with HTTP `429`/`503` backoff, strict `206` Range/EOF & byte verification (eliminating ~90% premature completions), readable ~`0.85s` speed & ETA cadence, queue search/sort, and silent Delete with **Delete Data** vs **Keep File** confirmation.
+- **⚡ Server Filename Auto-Buffer, Adaptive Auto Threads & Integrity:** Automatic `HEAD` → `Range: bytes=0-0` filename detection (`Content-Disposition` `filename*=` / `filename=` + redirects) right inside the New Download menu, `Auto` threads default + `429`/`503` backoff, strict `206`/EOF validation, inline Boost thread-lane peek, interactive starter launcher, and silent Delete with **Delete Data** vs **Keep File** prompts.
 - **🌙 True Background Media & Safari Magnet Fix:** Background `URLSession`, `.m3u8` / DASH background segment merging (`AVAssetDownloadURLSession` + `BGTaskScheduler`), Keep Screen Awake toggle, and upgraded **Safari Helper** Web Extension (`magnet:` link interception + cold-start URL sheet launch, fetch/XHR sniffer & batch popup).
 - **🧲 Pure-Swift BitTorrent & Magnets (`TorrentEngine`):** Built-in DHT/PEX/LSD swarm downloads, BEP-9 magnet metadata prefetch, live **Swarm Inspector**, `.torrent` file tree picking, sequential piece streaming, custom trackers & seeding controls.
 - **🛡 Fixed Shield Blocker Browser & OLED Dark-Page:** Third-party `url-filter` WebKit rules + fast O(1) native host-set blocking, live filter-list update progress, **OLED Dark-Page Mode** CSS toggle, 1-tap **Clear Cookies & Site Data**, header forwarding (`Cookie`, `User-Agent`, `Referer`), and `.m3u8` / DASH sniffer.
-- **🎵 7 Music Styles + Dolby/HDR VLC Video Player:** Hybrid `AVPlayer` + `MobileVLCKit` (`MKV`, `Dolby`/`EAC3`/`AC3`, `DTS`, `HDR`), codec/HDR badges, Night Volume Boost (`200%`), Bluetooth audio delay, Skip Intro (`+85s`), Up Next overlay, live `.srt`/`.vtt`/`.ass` subtitles, live PCM audio spectrum, Crossfade DSP presets, A-B loop, and `MiniPlayerBar` progress strip.
-- **🗂 Direct Files, NEW Badges, Backup & Storage Visual:** Clean folder drill-down with **NEW** unseen badges, tap-to-open `.torrent` files, `ZIP`/`7z`/`RAR`/`TAR.GZ` archives, Wi-Fi File Server, Visual Storage Breakdown bar, **1-Tap JSON Backup & Restore**, and an in-app Update Checker.
+- **🎵 7 Music Styles, Dual Video/Music Mini-Player & Dolby/HDR VLC Player:** Hybrid `AVPlayer` + `MobileVLCKit` (`MKV`, `Dolby`/`EAC3`/`AC3`, `DTS`, `HDR`), Night Volume Boost (`200%`), hold-only `2.0x` speed + auto-fading Lock pill, unified Video & Music `MiniPlayerBar` with Minimize button & source swap pill, `.lrc`/`.srt`/`.ass` controls, live PCM audio spectrum, and Crossfade DSP presets.
+- **🗂 Per-File Thumbnails, 4 View Modes, 5 Sorts & Breadcrumbs:** Cached thumbnails across Videos/Audio/Images/PDFs, **List / Compact / 2-Col Grid / 3-Col Gallery** + **Date / Name / Size / Kind / Extension** persisted sorting, type filter chips, tappable folder breadcrumbs, **NEW** badges, `ZIP`/`7z`/`RAR`/`TAR.GZ` archives, Wi-Fi File Server, Visual Storage Breakdown, and **1-Tap JSON Backup & Restore**.
 - **🎨 Category-Wise Settings, 6 Tab Styles & Previews:** Apple-Settings category hub with live previews for all Themes, Accents, **6 Tab Bar Styles** (`Floating Glass`, `Dynamic Island`, `Edge Dock`, `Gradient`, `Minimal Dots`, `Spatial Bubble`), **4 Notification Styles** synced to your Download Progress Bar, and **8 App Icons (4 Normal + 4 Dark)**.
 
 ---
