@@ -10,7 +10,7 @@
       "bundleIdentifier": "com.parbindersran.DownMergr",
       "developerName": "Parbinder Singh Sran",
       "subtitle": "Multi-Engine Boost Downloader, Background Media & Player",
-      "localizedDescription": "DownMergr Pro combines Simple HTTP (background URLSession), Dual-Route Wi-Fi + Cellular & Multi-Mirror Boost (8-256 threads), auto-opening BitTorrent & Magnet downloads with sequential streaming, HLS (.m3u8) / DASH background media sniffing & MP4 merging, fixed WebKit third-party url-filter Shield Blocker Browser with OLED Dark-Page mode, Apple-Settings category hub with live visual previews, 7-style Music Player + nPlayer-inspired Video HUD (sleep timer, folder Next/Prev, seekable bars), 6 customizable Tab Bar styles, 4 Notification styles synced with Download Progress, Zip/7z/RAR Archive Manager, Wi-Fi File Server, Liquid Glass + OLED Black UI, Safari Auto-Detector Extension, 1-tap JSON Backup & Restore, 8 App Icons (4 Normal + 4 Dark), and Live Activities + Dynamic Island — 100% on-device with zero tracking.",
+      "localizedDescription": "DownMergr Pro combines Simple HTTP (background URLSession), Dual-Route Wi-Fi + Cellular & Multi-Mirror Boost (8-256 threads), auto-opening BitTorrent & Magnet downloads with sequential streaming, HLS (.m3u8) / DASH background media sniffing & MP4 merging, Shield 2.0 Ad/Tracker Browser with persistent tabs, configurable homepage & 6 search engines, background media play, category Settings hub with live visual previews, Basic-first + Tabbed Studio Music & Pro Universal Video Players, 6 customizable Tab Bar styles, 4 Notification styles synced with Download Progress, Zip/7z/RAR Archive Manager, Wi-Fi File Server, Liquid Glass + OLED Black UI, Safari Auto-Detector Extension, 1-tap JSON Backup & Restore, 8 App Icons (4 Normal + 4 Dark), and Live Activities + Dynamic Island — 100% on-device with zero tracking.",
       "iconURL": "https://raw.githubusercontent.com/Parbindersran/DownMergrPro-Releases/main/assets/app-icon.png",
       "tintColor": "#0EA5E9",
       "category": "utilities",
@@ -23,6 +23,16 @@
         "https://raw.githubusercontent.com/Parbindersran/DownMergrPro-Releases/main/assets/screenshots/06-settings-glass.png"
       ],
       "versions": [
+        {
+          "version": "1.7.0",
+          "buildVersion": "12",
+          "date": "2026-12-23",
+          "localizedDescription": "v1.7.0 — Reliability, Browser Shield 2.0, Background Media & Studio Players: Fixed Video-Open @MainActor/drawable crash and pause-to-resume progress reset bugs across HTTP & BitTorrent, added 4-attempt transient chunk retry, redesigned Basic-first + Tabbed Studio Video & Music Players (Pro Universal codec engine, Continue Watching resume shelf, Play/Shuffle All), unified Video/Music Mini-Player, upgraded Browser with open-tab restoration, configurable Homepage & 6 Search Engines, Shield 2.0 (per-site pause, cosmetic filtering, cookie banner suppression, tracking URL stripping), Background Media Playback + in-page ad skipper, Clean Reader Mode, Find in Page, and HLS .m3u8 Quality Grabber, plus Files Recents shelf, Folder Color Tags, and Quick Speed Presets.",
+          "downloadURL": "https://github.com/Parbindersran/DownMergrPro-Releases/releases/download/v1.7.0/DownMergrPro-v1.7.0.ipa",
+          "size": 69897793,
+          "sha256": "01f4247139b75fe728ceb9fe17a7b78b7e4d71e288cc901f052ad3c27dabe4f3",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.6.1",
           "buildVersion": "11",
