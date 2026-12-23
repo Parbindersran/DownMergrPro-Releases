@@ -15,11 +15,15 @@
     <a href="https://github.com/Parbindersran/DownMergrPro-Releases/stargazers">
       <img src="https://img.shields.io/github/stars/Parbindersran/DownMergrPro-Releases?style=for-the-badge&color=F59E0B&label=Stars" alt="GitHub Stars" />
     </a>
+    <a href="https://github.com/sponsors/Parbindersran">
+      <img src="https://img.shields.io/badge/Sponsor-%E2%99%A5%20GitHub%20Sponsors-EC4899?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="GitHub Sponsors" />
+    </a>
     <img src="https://img.shields.io/badge/Privacy-100%25%20On--Device-6366F1?style=for-the-badge" alt="100% On-Device" />
   </p>
   <p>
     <a href="https://parbindersran.github.io/DownMergrPro-Releases/"><strong>🌐 Open Web Release Portal</strong></a> ·
     <a href="https://parbindersran.github.io/DownMergrPro-Releases/feedback.html"><strong>💬 Report Bug / Feature Request</strong></a> ·
+    <a href="https://github.com/sponsors/Parbindersran"><strong>♥ Sponsor on GitHub</strong></a> ·
     <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases"><strong>🍎 Releases &amp; Downloads</strong></a> ·
     <a href="https://github.com/Parbindersran"><strong>👤 @Parbindersran</strong></a>
   </p>
@@ -69,3 +73,16 @@ https://raw.githubusercontent.com/Parbindersran/DownMergrPro-Releases/main/apps.
 ### Direct Downloads
 - **iOS / iPadOS (`.ipa`):** Download `DownMergrPro-v1.7.0.ipa` from [GitHub Releases](https://github.com/Parbindersran/DownMergrPro-Releases/releases) for TrollStore, AltStore, SideStore, or developer certificate signing.
 - **Android (`API 24+`, `.apk`):** Download `DownMergrPro-v1.7.0.apk` directly from [GitHub Releases](https://github.com/Parbindersran/DownMergrPro-Releases/releases).
+
+---
+
+## ♥ Sponsor DownMergr Pro &amp; Store Publishing Fund
+
+DownMergr Pro stays **100% free with zero ads, zero trackers, and zero subscriptions**. Sponsorships directly fund official **Google Play ($25)** &amp; **Apple App Store ($99/yr)** publishing (`$124` Store Fund goal). Sponsors can choose to **show their name/handle on the [Community Supporters Wall](https://parbindersran.github.io/DownMergrPro-Releases/#sponsor-section)** or **donate anonymously** via [GitHub Sponsors](https://github.com/sponsors/Parbindersran).
+
+| Tier | Amount | Link |
+| --- | --- | --- |
+| ☕ **Coffee Supporter** | `$2` (One-Time or Monthly) | [**Sponsor $2 on GitHub ♥**](https://github.com/sponsors/Parbindersran?frequency=one-time&amount=2) |
+| ⚡ **Boost Patron** *(Popular)* | `$5` (One-Time or Monthly) | [**Sponsor $5 on GitHub ♥**](https://github.com/sponsors/Parbindersran?frequency=one-time&amount=5) |
+| 🚀 **Founder Sponsor** | `$15` (One-Time or Monthly) | [**Sponsor $15 on GitHub ♥**](https://github.com/sponsors/Parbindersran?frequency=one-time&amount=15) |
+| ✨ **Custom Amount** | `$1–$500` (Public or Anonymous) | [**Choose Custom Amount on Portal ♥**](https://parbindersran.github.io/DownMergrPro-Releases/#sponsor-section) |
