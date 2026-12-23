@@ -24,6 +24,16 @@
       ],
       "versions": [
         {
+          "version": "1.7.5",
+          "buildVersion": "13",
+          "date": "2026-12-23",
+          "localizedDescription": "v1.7.5 — Smart Video & Music Sniffer, 2-Row Start Page, YouTube Mini-Player PiP, Media Thumbnails & 3-Dot Glass Visualizers: Upgraded Browser Media Grabber with icon-only trigger, strict Video & Music filtering with Quality/Format/Duration/Size tags, 2-row Start Page (YouTube, Google, Facebook, X + user-editable Most Opened sites), auto-minimized YouTube/web playback in MiniPlayerBar with instant Floating PiP & background playback, fixed Media Tab row clickability with cached album/video thumbnails, and upgraded Liquid Glass Music Player featuring visible top 3-dot switcher (Cover Art, Synced Lyrics, Audio Visualizers), horizontal Cover swipe Next/Previous track, and 4 reactive Audio Visualizers (Spectrum Bars, Beat Halo, Melody Wave, Aurora Orbs).",
+          "downloadURL": "https://github.com/Parbindersran/DownMergrPro-Releases/releases/download/v1.7.5/DownMergrPro-v1.7.5.ipa",
+          "size": 69970451,
+          "sha256": "d74edda20044e51da9bfdf1f154c49bb7d8df5a74db159f68ee79521cb0db6c3",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.7.0",
           "buildVersion": "12",
           "date": "2026-12-23",

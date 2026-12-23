@@ -3,10 +3,10 @@
   <h1>DownMergr Pro — iOS, iPadOS &amp; Android</h1>
   <p><strong>Dual-Route Wi-Fi + Cellular Boost Downloader (8–256 Threads), Background Media &amp; <code>.m3u8</code> Merger, BitTorrent Client, Shield 2.0 Browser &amp; Pro Universal Media Player</strong></p>
   <p>
-    <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases">
-      <img src="https://img.shields.io/badge/iOS%20%2F%20iPadOS-v1.7.0%20(.ipa)-0EA5E9?style=for-the-badge&logo=apple&logoColor=white" alt="iOS v1.7.0" />
+    <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.7.5">
+      <img src="https://img.shields.io/badge/iOS%20%2F%20iPadOS-v1.7.5%20(.ipa)-0EA5E9?style=for-the-badge&logo=apple&logoColor=white" alt="iOS v1.7.5" />
     </a>
-    <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases">
+    <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.7.0">
       <img src="https://img.shields.io/badge/Android-v1.7.0%20(.apk)-10B981?style=for-the-badge&logo=android&logoColor=white" alt="Android v1.7.0" />
     </a>
     <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases">
@@ -35,7 +35,13 @@
 
 ---
 
-## ✨ What's New in v1.7.0 (iOS, iPadOS &amp; Android)
+## ✨ What's New in iOS `v1.7.5`
+
+- **🎞️ Smart Video &amp; Music Sniffer + Permanent Icon Grabber:** Automatically detects playable streams &amp; embeds filtered strictly to **Video &amp; Music** with Quality label, Format, Duration &amp; Estimated Size, opened via an icon-only Grabber trigger + live count badge.
+- **🧭 2-Row Browser Start Page &amp; Mini-Player Auto-PiP:** Fixed quick-access Row 1 (**YouTube · Google · Facebook · X**) + user-editable Row 2 **Most Opened** shortcuts; played YouTube/web videos auto-minimize into the **MiniPlayerBar** with instant **Floating PiP** (`pip.enter`) &amp; background audio while keeping pages scrollable.
+- **🎵 Media Thumbnails, Tap Fix &amp; 3-Dot Glass Player Visualizers:** Fixed track/video tap handling across Media rows with cached artwork &amp; video thumbnails, bitrate tags, visible top **3-dot switcher** (`Cover Art · Synced Lyrics · Audio Visualizers`), horizontal Cover swipe Next/Previous song, and 4 real-time Audio Visualizers (**Spectrum Bars**, **Beat Halo**, **Melody Wave**, **Aurora Orbs**).
+
+## ✨ Highlights from `v1.7.0` (iOS, iPadOS &amp; Android)
 
 - **⚡ Rock-Solid Pause → Resume Progress & Dual-Route Boost:** Fixed pause/resume checkpoint flooring across HTTP & BitTorrent, added 4-attempt transient chunk recovery, server filename auto-detection (`Content-Disposition` `filename*=` / `filename=`), adaptive Auto Threads (`8–256`), and live W/M speed telemetry.
 - **🌐 Modern Browser &amp; Shield 2.0:** Automatic session tab restoration on launch, configurable Homepage (`Start Page`, `Search Engine Home`, `Custom Website`) &amp; 6 selectable Search Engines, **Shield 2.0** (per-site pause, cosmetic ad hiding, cookie banner suppression, URL tracking parameter stripping, live filter sync), **Background Media Playback** with in-page ad skipping, **Clean Reader Mode**, **Find in Page**, and **HLS `.m3u8` Quality Grabber** with one-tap ad-free in-app playback.
@@ -71,8 +77,8 @@ https://raw.githubusercontent.com/Parbindersran/DownMergrPro-Releases/main/apps.
 ```
 
 ### Direct Downloads
-- **iOS / iPadOS (`.ipa`):** Download `DownMergrPro-v1.7.0.ipa` from [GitHub Releases](https://github.com/Parbindersran/DownMergrPro-Releases/releases) for TrollStore, AltStore, SideStore, or developer certificate signing.
-- **Android (`API 24+`, `.apk`):** Download `DownMergrPro-v1.7.0.apk` directly from [GitHub Releases](https://github.com/Parbindersran/DownMergrPro-Releases/releases).
+- **iOS / iPadOS (`.ipa` — Latest `v1.7.5`):** Download `DownMergrPro-v1.7.5.ipa` from [v1.7.5 Release](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.7.5) for TrollStore, AltStore, SideStore, or developer certificate signing (previous `v1.7.0` preserved at [v1.7.0 Release](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.7.0)).
+- **Android (`API 24+`, `.apk` — `v1.7.0`):** Download `DownMergrPro-v1.7.0.apk` directly from [v1.7.0 Release](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.7.0).
 
 ---
 
