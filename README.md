@@ -3,8 +3,8 @@
   <h1>DownMergr Pro — iOS, iPadOS &amp; Android</h1>
   <p><strong>Dual-Route Wi-Fi + Cellular Boost Downloader (8–256 Threads), Background Media &amp; <code>.m3u8</code> Merger, BitTorrent Client, Shield 2.0 Browser &amp; Pro Universal Media Player</strong></p>
   <p>
-    <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.7.6">
-      <img src="https://img.shields.io/badge/iOS%20%2F%20iPadOS-v1.7.6%20(.ipa)-0EA5E9?style=for-the-badge&logo=apple&logoColor=white" alt="iOS v1.7.6" />
+    <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.8.0">
+      <img src="https://img.shields.io/badge/iOS%20%2F%20iPadOS-v1.8.0%20(.ipa)-0EA5E9?style=for-the-badge&logo=apple&logoColor=white" alt="iOS v1.8.0" />
     </a>
     <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.7.0">
       <img src="https://img.shields.io/badge/Android-v1.7.0%20(.apk)-10B981?style=for-the-badge&logo=android&logoColor=white" alt="Android v1.7.0" />
@@ -35,14 +35,16 @@
 
 ---
 
-## ✨ What's New in iOS `v1.7.6`
+## ✨ What's New in iOS `v1.8.0`
 
-- **🎬 YouTube SPA Resolver, Grouped Grabber &amp; Corner Video PiP:** Intercepts SPA navigation &amp; JSON streams natively, keeps YouTube visible &amp; scrollable with Browser-Video Mini-Player fallback and `readyToPlay`-gated PiP, groups Media Grabber streams under one card (thumbnail, channel/site pill, FPS/codec/audio indicator, filename preview, Mini-PiP &amp; `Saved ✓`), and adds a draggable in-app **Corner Video Window** across every tab.
-- **🎵 Cleaner Media Tab &amp; Downloads-Only Add Button:** Removes `+` triggers from Media &amp; Browser (Add lives strictly in Downloads), streamlines Media into a crisp grouped Liquid Glass list with smart `Artist – Title` parsing, deduplicated tracks, and vibrant cover gradients.
-- **🎨 Cover-Adaptive Music Player, 8 Visualizers &amp; Upgraded Liquid Glass:** Adapts full Music Player &amp; `MiniPlayerBar` colors from cover art, expands visualizers to **8 multi-color reactive styles**, advances views smoothly by tapping the **3-dot pill** (while keeping swipes), and brings real frosted `.ultraThinMaterial` + specular Liquid Glass rims app-wide.
-- **⚡ Interactive Widget, Faster Torrents, Attentive Keep-Alive &amp; Developer Support:** Live Home Screen &amp; Lock Screen Download Widget with Pause/Resume button, parallel DHT + fallback public trackers + 16-peer magnet metadata dialing + inline Torrent files in Downloads rows, rich Keep-Alive Mode info cards, cleaner Settings without quick-presets clutter, and Direct GitHub Sponsors support inside **Updates &amp; Developer Info**.
+- **📺 Native YouTube Background &amp; System PiP:** Multi-client YouTube stream resolver + header-signed adaptive HLS/MP4 playback, root-mounted persistent `AVPlayerLayer` bridge for instant Mini-Player System PiP &amp; swipe-Home Auto-PiP, and exclusive `AVAudioSession` Lock Screen screen-off playback.
+- **🎚️ Standing Vertical 10-Band EQ, Pro Video Gestures &amp; HUD Timer:** Replaced stacked sliders with upright standing EQ faders, glowing response curve &amp; 6 presets (`Flat`, `Bass Boost`, `Vocal Clear`, `Studio`, `Electronic`, `Acoustic`), axis-locked anchored video drag (fixing brightness/volume jumps, hardware brightness + system volume, scrub preview &amp; 3-zone double-tap `-10s / Play / +10s`), and user-selectable Video HUD Auto-Hide timeout (`2s–10s / Never`).
+- **✨ Liquid Glass Toggle &amp; System-Adaptive Alerts:** Turn translucent Liquid Glass `On/Off` under Settings → Appearance, and enjoy iOS Light/Dark/Tinted blending across banners, Lock Screen Live Activities &amp; Widgets.
+- **🗂️ Auto-Sort Downloads, Distinct Media &amp; Files Tabs, Web Tabs Close-All &amp; Active-Only Speeds:** Route new downloads automatically into type folders (`Videos/`, `Music/`, `Archives/`, `Documents/`, `Images/`, `Torrents/`) or save into one chosen folder, enjoy a true 2-column Albums Grid in Media vs. Storage stats &amp; quick Auto-Sort in Files, manage open Browser tabs with **Close All** &amp; easy per-tab close, and measure true active-only average speeds excluding stalls.
 
-## ✨ Highlights from `v1.7.5` &amp; `v1.7.0` (iOS, iPadOS &amp; Android)
+## ✨ Highlights from `v1.7.6` &amp; `v1.7.0` (iOS, iPadOS &amp; Android)
+
+- **🎬 v1.7.6 Highlights:** YouTube SPA interception, grouped Media Grabber cards with thumbnail/codec/FPS &amp; filename preview, movable in-app Corner Video Window, interactive Home/Lock Screen Download Widget, 8 cover-adaptive music visualizers, and parallel DHT + 16-peer torrent metadata dialing.
 
 - **⚡ Rock-Solid Pause → Resume Progress & Dual-Route Boost:** Fixed pause/resume checkpoint flooring across HTTP & BitTorrent, added 4-attempt transient chunk recovery, server filename auto-detection (`Content-Disposition` `filename*=` / `filename=`), adaptive Auto Threads (`8–256`), and live W/M speed telemetry.
 - **🌐 Modern Browser &amp; Shield 2.0:** Automatic session tab restoration on launch, configurable Homepage (`Start Page`, `Search Engine Home`, `Custom Website`) &amp; 6 selectable Search Engines, **Shield 2.0** (per-site pause, cosmetic ad hiding, cookie banner suppression, URL tracking parameter stripping, live filter sync), **Background Media Playback** with in-page ad skipping, **Clean Reader Mode**, **Find in Page**, and **HLS `.m3u8` Quality Grabber** with one-tap ad-free in-app playback.
@@ -78,7 +80,7 @@ https://raw.githubusercontent.com/Parbindersran/DownMergrPro-Releases/main/apps.
 ```
 
 ### Direct Downloads
-- **iOS / iPadOS (`.ipa` — Latest `v1.7.6`):** Download `DownMergrPro-v1.7.6.ipa` from [v1.7.6 Release](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.7.6) for TrollStore, AltStore, SideStore, or developer certificate signing (previous releases preserved at [v1.7.5](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.7.5) &amp; [v1.7.0](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.7.0)).
+- **iOS / iPadOS (`.ipa` — Latest `v1.8.0`):** Download `DownMergrPro-v1.8.0.ipa` from [v1.8.0 Release](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.8.0) for TrollStore, AltStore, SideStore, or developer certificate signing (previous releases preserved at [v1.7.6](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.7.6), [v1.7.5](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.7.5) &amp; [v1.7.0](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.7.0)).
 - **Android (`API 24+`, `.apk` — `v1.7.0`):** Download `DownMergrPro-v1.7.0.apk` directly from [v1.7.0 Release](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.7.0).
 
 ---
