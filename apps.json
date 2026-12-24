@@ -24,6 +24,16 @@
       ],
       "versions": [
         {
+          "version": "1.7.6",
+          "buildVersion": "14",
+          "date": "2026-12-24",
+          "localizedDescription": "v1.7.6 — YouTube SPA PiP, Media Redesign, Cover-Adaptive 8 Visualizers, Liquid Glass Mini-Player, Corner Video PiP, Interactive Widget & Developer Support: Intercepts YouTube SPA player streams with Browser-Video Mini-Player fallback and readyToPlay-gated PiP, groups Media Grabber streams under one card with thumbnail, channel/site pill, FPS/codec/audio badge, and filename preview, keeps Add button strictly in Downloads, redesigns Media tab with deduplicated Liquid Glass rows, Artist-Title parsing, and vibrant cover gradients, upgrades app-wide Liquid Glass & cover-adaptive MiniPlayerBar, adapts full Music Player colors to cover art with 8 visualizers and tap-to-advance 3-dot pill, adds movable in-app Corner Video Window and interactive Home/Lock Screen Download Widget, speeds up Torrents (parallel DHT, fallback trackers, 16-peer metadata dial & inline files), shows attentive Keep-Alive Mode info, removes Settings quick-presets clutter, and adds Direct Support in Developer Info.",
+          "downloadURL": "https://github.com/Parbindersran/DownMergrPro-Releases/releases/download/v1.7.6/DownMergrPro-v1.7.6.ipa",
+          "size": 71717812,
+          "sha256": "30b2da1320b0056011c6ea031da4e551034135cf2d4b620b85902cc1a439aab9",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.7.5",
           "buildVersion": "13",
           "date": "2026-12-23",
