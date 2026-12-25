@@ -3,8 +3,8 @@
   <h1>DownMergr Pro — iOS, iPadOS &amp; Android</h1>
   <p><strong>Dual-Route Wi-Fi + Cellular Boost Downloader (8–256 Threads), Background Media &amp; <code>.m3u8</code> Merger, BitTorrent Client, Shield 2.0 Browser &amp; Pro Universal Media Player</strong></p>
   <p>
-    <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.9.0">
-      <img src="https://img.shields.io/badge/iOS%20%2F%20iPadOS-v1.9.0%20(.ipa)-0EA5E9?style=for-the-badge&logo=apple&logoColor=white" alt="iOS v1.9.0" />
+    <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.0.0">
+      <img src="https://img.shields.io/badge/iOS%20%2F%20iPadOS-v2.0.0%20(.ipa)-0EA5E9?style=for-the-badge&logo=apple&logoColor=white" alt="iOS v2.0.0" />
     </a>
     <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.7.0">
       <img src="https://img.shields.io/badge/Android-v1.7.0%20(.apk)-10B981?style=for-the-badge&logo=android&logoColor=white" alt="Android v1.7.0" />
@@ -25,6 +25,7 @@
     <a href="https://parbindersran.github.io/DownMergrPro-Releases/feedback.html"><strong>💬 Report Bug / Feature Request</strong></a> ·
     <a href="https://github.com/sponsors/Parbindersran"><strong>♥ Sponsor on GitHub</strong></a> ·
     <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases"><strong>🍎 Releases &amp; Downloads</strong></a> ·
+    <a href="https://x.com/parbindersran"><strong>𝕏 Follow @parbindersran</strong></a> ·
     <a href="https://github.com/Parbindersran"><strong>👤 @Parbindersran</strong></a>
   </p>
 </div>
@@ -35,12 +36,17 @@
 
 ---
 
-## ✨ What's New in iOS `v1.9.0`
+## ✨ What's New in iOS `v2.0.0`
 
-- **🕶️ Stealth Mono Primary Icon, OLED Glass &amp; Zero Overlap:** **Stealth Mono** is now the default icon everywhere, Liquid Glass works reliably across `OLED Black` and all themes, and automatic tab-bar measurement (`+16pt`) prevents any bottom item on all 5 tabs or Settings subpages from sliding under the dock.
-- **📺 Web Video Floating Overlay PiP + Full BG &amp; Mini-Player Controls:** Adds `▶ PiP • BG` and `Mini` pills right over playing web videos, strengthens background playback &amp; lock-screen controls, and enables seeking, `-10s/+10s`, Corner PiP, and Quick Return in the native player.
-- **🛡️ Permissive Open-Source Adblocker (`WKErrorDomain Error 6` Fixed) + Stats UI:** Adds permissive **hBlock (`MIT`)** alongside **StevenBlack (`MIT`)** and **1Hosts Lite (`MPL-2.0`)**, fixes WebKit regex compilation failures, adds 1-tap refresh + auto-update schedule, and displays **Ads Blocked / Pop-ups / Active Domains / Est. Data Saved**.
-- **📦 Live Archive Progress Dialog, Accessible Video UI &amp; Rich Wi-Fi/Mobile Bars:** Live total &amp; per-file archive progress with **Minimize** &amp; **Cancel**, `44×44pt+` accessible Video Player icons, cumulative Wi-Fi vs. Mobile Data progress bars with true `Dual Lane` tracks, `Today / 7D / 30D / Year / All Time` telemetry, Media Search icon + swipe quick actions, hold context menus everywhere, and theme-adaptive Notifications &amp; Widgets (`Detailed` / `Minimized`).
+- **⚡ 120Hz ProMotion Smoothness, Docked Viewport Clipping &amp; Zero-Lag Engine:** Strictly clips all scrollable lists and Settings subpages above the bottom dock so scrolled items appear cleanly upward and never pass underneath tabs; throttles background DOM/telemetry churn and upgrades active visualizers to adaptive **120Hz ProMotion**.
+- **📺 Buffer-Free Web Video Playback &amp; Top-Left PiP Pills:** Stops premature web-player pausing/hijacking, preflights native handoff with smooth WebView PiP fallback, and moves floating `▶ PiP • BG` &amp; `Mini` overlay pills to the **top-left** clear of player controls.
+- **🚀 2 New Speed Merge Animations &amp; Premium Polish:** Adds **Quantum Collider** and **Dual Highway** home merge visualizers, live dual-wave card sparklines, Mini-Player glowing progress hairline, Safari-style auto-tuck browser bars on scroll, ambient cover-art glow in Media, and richer Dynamic Island dual route rings + Pause/Resume.
+- **📷 QR Scanner, Wi-Fi Transfer QR, ZIP Peek &amp; SHA-256/MD5 Verifier:** Adds camera QR link/magnet scanner, scannable Wi-Fi File Server QR code, ZIP contents preview + selective extraction, and built-in SHA-256/MD5 hash comparison.
+- **🎛️ Richer Settings &amp; Developer Card:** Clean identity Hero Card, tap-to-cycle framed live previews, instant `Mobile Limit` chips, 120Hz &amp; Haptics toggles, and **Follow on X (`@parbindersran`)**.
+
+## ✨ Highlights from `v1.9.0` &amp; Prior Releases (iOS, iPadOS &amp; Android)
+
+- **🕶️ v1.9.0 Highlights:** Stealth Mono primary icon, OLED Black Liquid Glass, permissive open-source `hBlock` (`MIT`) + `StevenBlack` + `1Hosts Lite` adblocker with Shield Stats, live Archive progress dialog with Minimize &amp; Cancel, accessible Video Player controls, cumulative W/M progress bars, &amp; theme-adaptive notifications/widgets.
 
 ## ✨ Highlights from `v1.8.0`, `v1.7.6` &amp; `v1.7.0` (iOS, iPadOS &amp; Android)
 
@@ -80,7 +86,7 @@ https://raw.githubusercontent.com/Parbindersran/DownMergrPro-Releases/main/apps.
 ```
 
 ### Direct Downloads
-- **iOS / iPadOS (`.ipa` — Latest `v1.9.0`):** Download `DownMergrPro-v1.9.0.ipa` from [v1.9.0 Release](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.9.0) for TrollStore, AltStore, SideStore, or developer certificate signing (previous releases preserved at [v1.8.0](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.8.0), [v1.7.6](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.7.6) &amp; [v1.7.0](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.7.0)).
+- **iOS / iPadOS (`.ipa` — Latest `v2.0.0`):** Download `DownMergrPro-v2.0.0.ipa` from [v2.0.0 Release](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.0.0) for TrollStore, AltStore, SideStore, or developer certificate signing (previous releases preserved at [v1.9.0](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.9.0), [v1.8.0](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.8.0), [v1.7.6](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.7.6) &amp; [v1.7.0](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.7.0)).
 - **Android (`API 24+`, `.apk` — `v1.7.0`):** Download `DownMergrPro-v1.7.0.apk` directly from [v1.7.0 Release](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.7.0).
 
 ---

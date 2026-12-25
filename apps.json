@@ -24,6 +24,16 @@
       ],
       "versions": [
         {
+          "version": "2.0.0",
+          "buildVersion": "17",
+          "date": "2026-12-25",
+          "localizedDescription": "v2.0.0 — 120Hz ProMotion Smoothness, Docked Viewport Clipping, Buffer-Free Web Video, Top-Left PiP Pills, Quantum Collider & Dual Highway Merge Animations, QR Scanner & Wi-Fi QR, ZIP Peek + SHA-256/MD5 Verifier & Rich Settings: Prevents any scrolled content from passing under the floating tab bar, eliminates MutationObserver & telemetry lag, preflights native web video PiP fallback, adds Quantum Collider and Dual Highway speed merge animations, adds dual-wave card sparklines, glowing Mini-Player hairline, Safari-style auto-tuck browser bars, ambient cover glow, Dynamic Island dual route ring + Pause/Resume, camera QR scanner + Wi-Fi Transfer QR, selective ZIP entry extraction, SHA-256/MD5 integrity check, Identity Hero Card, tap-to-cycle previews, ProMotion 120Hz/Haptics toggles & Follow on X (@parbindersran).",
+          "downloadURL": "https://github.com/Parbindersran/DownMergrPro-Releases/releases/download/v2.0.0/DownMergrPro-v2.0.0.ipa",
+          "size": 74627880,
+          "sha256": "c42e9fc54a600e8a3e7c0d25a8220c9c70698bf35909e2fc2bce89e32bf43d02",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.9.0",
           "buildVersion": "16",
           "date": "2026-12-25",
