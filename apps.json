@@ -24,6 +24,16 @@
       ],
       "versions": [
         {
+          "version": "1.9.0",
+          "buildVersion": "16",
+          "date": "2026-12-25",
+          "localizedDescription": "v1.9.0 — Stealth Mono Default Icon, YouTube Overlay PiP & BG Controls, Open-Source hBlock/StevenBlack/1Hosts Adblocker (Error 6 Fixed), WinRAR Archive Dialog, Accessible Video Player, Accurate Dual-Route Bars & Theme-Adaptive Widgets/Notifications: Sets Stealth Mono as primary icon, fixes Liquid Glass across OLED Black, auto-measures tab-bar safe-area clearance, adds in-video YouTube overlay PiP/Mini-Player & Lock-Screen controls, adds Media search icon + swipe quick actions + hold context menus across all layouts, adds WinRAR-style zip/extract dialog with Minimize & Cancel, adds Session/Today/7D/30D/Year/All Time stats, adds MIT hBlock + fixes WKErrorDomain Code=6 with Shield Stats UI, upgrades Video Player to 44pt+ accessible controls, switches progress bars to cumulative Wi-Fi vs Mobile split with Dual Lane tracks, and adapts all banners/widgets/Live Activities to active theme with Detailed or Minimized layout.",
+          "downloadURL": "https://github.com/Parbindersran/DownMergrPro-Releases/releases/download/v1.9.0/DownMergrPro-v1.9.0.ipa",
+          "size": 74455080,
+          "sha256": "20024d53b249a4a7a0042ac0fb00c2f7c9810334774b6d79ff475588eef8d5d8",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.8.0",
           "buildVersion": "15",
           "date": "2026-12-24",

@@ -3,8 +3,8 @@
   <h1>DownMergr Pro — iOS, iPadOS &amp; Android</h1>
   <p><strong>Dual-Route Wi-Fi + Cellular Boost Downloader (8–256 Threads), Background Media &amp; <code>.m3u8</code> Merger, BitTorrent Client, Shield 2.0 Browser &amp; Pro Universal Media Player</strong></p>
   <p>
-    <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.8.0">
-      <img src="https://img.shields.io/badge/iOS%20%2F%20iPadOS-v1.8.0%20(.ipa)-0EA5E9?style=for-the-badge&logo=apple&logoColor=white" alt="iOS v1.8.0" />
+    <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.9.0">
+      <img src="https://img.shields.io/badge/iOS%20%2F%20iPadOS-v1.9.0%20(.ipa)-0EA5E9?style=for-the-badge&logo=apple&logoColor=white" alt="iOS v1.9.0" />
     </a>
     <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.7.0">
       <img src="https://img.shields.io/badge/Android-v1.7.0%20(.apk)-10B981?style=for-the-badge&logo=android&logoColor=white" alt="Android v1.7.0" />
@@ -35,14 +35,14 @@
 
 ---
 
-## ✨ What's New in iOS `v1.8.0`
+## ✨ What's New in iOS `v1.9.0`
 
-- **📺 Native YouTube Background &amp; System PiP:** Multi-client YouTube stream resolver + header-signed adaptive HLS/MP4 playback, root-mounted persistent `AVPlayerLayer` bridge for instant Mini-Player System PiP &amp; swipe-Home Auto-PiP, and exclusive `AVAudioSession` Lock Screen screen-off playback.
-- **🎚️ Standing Vertical 10-Band EQ, Pro Video Gestures &amp; HUD Timer:** Replaced stacked sliders with upright standing EQ faders, glowing response curve &amp; 6 presets (`Flat`, `Bass Boost`, `Vocal Clear`, `Studio`, `Electronic`, `Acoustic`), axis-locked anchored video drag (fixing brightness/volume jumps, hardware brightness + system volume, scrub preview &amp; 3-zone double-tap `-10s / Play / +10s`), and user-selectable Video HUD Auto-Hide timeout (`2s–10s / Never`).
-- **✨ Liquid Glass Toggle &amp; System-Adaptive Alerts:** Turn translucent Liquid Glass `On/Off` under Settings → Appearance, and enjoy iOS Light/Dark/Tinted blending across banners, Lock Screen Live Activities &amp; Widgets.
-- **🗂️ Auto-Sort Downloads, Distinct Media &amp; Files Tabs, Web Tabs Close-All &amp; Active-Only Speeds:** Route new downloads automatically into type folders (`Videos/`, `Music/`, `Archives/`, `Documents/`, `Images/`, `Torrents/`) or save into one chosen folder, enjoy a true 2-column Albums Grid in Media vs. Storage stats &amp; quick Auto-Sort in Files, manage open Browser tabs with **Close All** &amp; easy per-tab close, and measure true active-only average speeds excluding stalls.
+- **🕶️ Stealth Mono Primary Icon, OLED Glass &amp; Zero Overlap:** **Stealth Mono** is now the default icon everywhere, Liquid Glass works reliably across `OLED Black` and all themes, and automatic tab-bar measurement (`+16pt`) prevents any bottom item on all 5 tabs or Settings subpages from sliding under the dock.
+- **📺 YouTube Floating Overlay PiP + Full BG &amp; Mini-Player Controls:** Adds `▶ PiP • BG` and `Mini` pills right over playing videos, strengthens background playback &amp; lock-screen controls, and enables seeking, `-10s/+10s`, Corner PiP, and `"Back to YouTube"` in the native player.
+- **🛡️ Open-Source Adblocker (`WKErrorDomain Error 6` Fixed) + Stats UI:** Adds permissive **hBlock (`MIT`)** alongside **StevenBlack (`MIT`)** and **1Hosts Lite (`MPL-2.0`)**, fixes WebKit regex compilation failures, adds 1-tap refresh + auto-update schedule, and displays **Ads Blocked / Pop-ups / Active Domains / Est. Data Saved**.
+- **📦 WinRAR-Style Archive Dialog, Accessible Video UI &amp; Rich Wi-Fi/Mobile Bars:** Live total &amp; per-file archive progress with **Minimize** &amp; **Cancel**, `44×44pt+` accessible Video Player icons, cumulative Wi-Fi vs. Mobile Data progress bars with true `Dual Lane` tracks, `Today / 7D / 30D / Year / All Time` telemetry, Media Search icon + swipe quick actions, hold context menus everywhere, and theme-adaptive Notifications &amp; Widgets (`Detailed` / `Minimized`).
 
-## ✨ Highlights from `v1.7.6` &amp; `v1.7.0` (iOS, iPadOS &amp; Android)
+## ✨ Highlights from `v1.8.0`, `v1.7.6` &amp; `v1.7.0` (iOS, iPadOS &amp; Android)
 
 - **🎬 v1.7.6 Highlights:** YouTube SPA interception, grouped Media Grabber cards with thumbnail/codec/FPS &amp; filename preview, movable in-app Corner Video Window, interactive Home/Lock Screen Download Widget, 8 cover-adaptive music visualizers, and parallel DHT + 16-peer torrent metadata dialing.
 
@@ -80,7 +80,7 @@ https://raw.githubusercontent.com/Parbindersran/DownMergrPro-Releases/main/apps.
 ```
 
 ### Direct Downloads
-- **iOS / iPadOS (`.ipa` — Latest `v1.8.0`):** Download `DownMergrPro-v1.8.0.ipa` from [v1.8.0 Release](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.8.0) for TrollStore, AltStore, SideStore, or developer certificate signing (previous releases preserved at [v1.7.6](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.7.6), [v1.7.5](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.7.5) &amp; [v1.7.0](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.7.0)).
+- **iOS / iPadOS (`.ipa` — Latest `v1.9.0`):** Download `DownMergrPro-v1.9.0.ipa` from [v1.9.0 Release](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.9.0) for TrollStore, AltStore, SideStore, or developer certificate signing (previous releases preserved at [v1.8.0](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.8.0), [v1.7.6](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.7.6) &amp; [v1.7.0](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.7.0)).
 - **Android (`API 24+`, `.apk` — `v1.7.0`):** Download `DownMergrPro-v1.7.0.apk` directly from [v1.7.0 Release](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.7.0).
 
 ---
