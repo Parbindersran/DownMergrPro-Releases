@@ -24,6 +24,16 @@
       ],
       "versions": [
         {
+          "version": "2.1.0",
+          "buildVersion": "18",
+          "date": "2026-12-26",
+          "localizedDescription": "v2.1.0 — Pro Cinema Video HUD, Stutter-Free Web Video & Background Controls, Instant Torrents & 100% Completion, Clean Collapsible Home Speeds, Built-in PDF/Image/Doc Viewer, Duplicate Scanner, Tap-to-Browse Archives, System-Blended Live Activities, Dedicated Pop-Up Button & Mutual Player Exclusivity.",
+          "downloadURL": "https://github.com/Parbindersran/DownMergrPro-Releases/releases/download/v2.1.0/DownMergrPro-v2.1.0.ipa",
+          "size": 74742510,
+          "sha256": "2b65dbc8dd6f9d45e7fea8c4713ba6dae7aa523c3b8bcc8ebf4a83650d8cd72d",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "2.0.0",
           "buildVersion": "17",
           "date": "2026-12-25",
