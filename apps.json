@@ -24,6 +24,16 @@
       ],
       "versions": [
         {
+          "version": "2.2.2",
+          "buildVersion": "21",
+          "date": "2026-12-27",
+          "localizedDescription": "v2.2.2 — Centered Video Frame, 1-Tap Mini-Player PiP & Web Queue Title Sync, Sideload-Safe iCloud Drive Backup, Frosted Lock Screen Blend Toggle, Hybrid Paste & Grab Bar, Pro Music Tag Editor, Easy-Access Browser Tabs & CarPlay Integration: Locks unzoomed video centered & bounds zoomed pan inside frame; adds direct 1-tap PiP button on Mini-Player; syncs web/playlist track titles instantaneously across Next/Back skips; backs up Settings, Data Stats, Browser History & Open Tabs, Bookmarks, Playlists, Favorites & Tags to a chosen iCloud Drive folder with auto-sync; removes Quick Access clutter in Settings; fixes Lock Screen Live Activity & Widget frosted glass blend + toggle; adds Hybrid Paste & Grab bar on Home; upgrades Tag Editor with Cover Art picker, Artist-Title smart parse, lossless .m4a/.mp4 container write & .lrc lyrics editor; adds scrollable Browser tab strip, bottom tab buttons & URL-bar swipe switching; and wires CarPlay dashboard templates + car audio auto-resume.",
+          "downloadURL": "https://github.com/Parbindersran/DownMergrPro-Releases/releases/download/v2.2.2/DownMergrPro-v2.2.2.ipa",
+          "size": 75277399,
+          "sha256": "7e0f37b5a8d0142513232514be1249a2c97c42c7aad5efaaa398e5c58a904c0e",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "2.2.1",
           "buildVersion": "20",
           "date": "2026-12-27",
