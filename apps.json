@@ -24,6 +24,16 @@
       ],
       "versions": [
         {
+          "version": "2.2.0",
+          "buildVersion": "19",
+          "date": "2026-12-27",
+          "localizedDescription": "v2.2.0 — Spatial Multichannel 3D Audio, Video HUD Stop/Cancel & Speed Fix, On-Device Social & Stream Link Resolver + Lossless A/V Muxer, & Player/UI Polish: Adds Spatial Audio modes (Fixed/Head-Tracked/3D) across both players, fixes playback speed crashes, guarantees reliable tap/double-tap Video HUD with explicit Stop button & ripple arcs, adds Chapters/Bookmarks timeline pins, 90-degree rotation/mirror/color presets, paused frame-step & Listen as Audio; upgrades Music Player with saveable custom 10-band EQ, Preamp/Balance/Mono, PCM waveform scrubber, Turntable Vinyl mode, tap-to-seek lyrics (+-0.2s), 10s sleep fade & Car/Drive Mode; adds Corner PiP size/mute toggle & Mini-Player Up Next; adds native pure-Swift link quality resolver with adaptive pass-through muxing; hides transfer card sparkline by default; and refreshes Settings with Identity Hero artwork, Storage bar, Quick Shortcuts & Accent Swatches.",
+          "downloadURL": "https://github.com/Parbindersran/DownMergrPro-Releases/releases/download/v2.2.0/DownMergrPro-v2.2.0.ipa",
+          "size": 75076682,
+          "sha256": "56fac69dedaf2208c77abe598ea9e6a68a20d09eea70d3a77f893d5b57e45eb1",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "2.1.0",
           "buildVersion": "18",
           "date": "2026-12-26",
