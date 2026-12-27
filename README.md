@@ -3,8 +3,8 @@
   <h1>DownMergr Pro — iOS, iPadOS &amp; Android</h1>
   <p><strong>Dual-Route Wi-Fi + Cellular Boost Downloader (8–256 Threads), Background Media &amp; <code>.m3u8</code> Merger, BitTorrent Client, Shield 2.0 Browser &amp; Pro Universal Media Player</strong></p>
   <p>
-    <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.2.2">
-      <img src="https://img.shields.io/badge/iOS%20%2F%20iPadOS-v2.2.2%20(.ipa)-0EA5E9?style=for-the-badge&logo=apple&logoColor=white" alt="iOS v2.2.2" />
+    <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.3.0">
+      <img src="https://img.shields.io/badge/iOS%20%2F%20iPadOS-v2.3.0%20(.ipa)-0EA5E9?style=for-the-badge&logo=apple&logoColor=white" alt="iOS v2.3.0" />
     </a>
     <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.1.0">
       <img src="https://img.shields.io/badge/Android-v2.1.0%20(.apk)-10B981?style=for-the-badge&logo=android&logoColor=white" alt="Android v2.1.0" />
@@ -35,6 +35,14 @@
 > **Note:** This public repository hosts releases, GitHub Pages, the AltStore/SideStore `apps.json` feed, and community feedback.
 
 ---
+
+## ✨ What's New in iOS `v2.3.0` (Build 22)
+
+- **Smart Transfers, Completion Audio & Live Activity Metrics:** Adds **Bandwidth Saver** during active media playback (`2 MB/s` background cap), **5 selectable Completion Sound Presets**, and granular **Live Activity** toggles (Wi-Fi + Cellular Speeds, ETA, Transferred MB/GB); upgrades Home **Hybrid Paste & Grab** with artwork thumbnails & one-tap **Audio**, adds **Move to Top Priority**, **Retry + Cookies**, and instant **Torrent file filters** (`All / Videos / Skip All`).
+- **4 Selectable Mini-Player Styles, Live `.lrc` Ticker & Settings Preview:** Pick **Floating Glass**, **Compact Pill**, **Vinyl Dock**, or **Waveform Bar** in Settings with live visual preview, synchronized `.lrc` lyrics ticker inside the Mini-Player, playback speed & track sleep badges, and an interactive **Lock/Home Screen Music Widget**.
+- **Video Up Next Queue, Dual Subtitles & Auto VTT Scrub Sprites:** Adds a dedicated **Up Next** reorderable Video Studio queue tab, **Dual Bilingual Subtitles** (`+2nd Sub`), automatic background **VTT thumbnail sprite** generation for smooth scrubbing, live **Pinch Zoom %** badge, and per-folder/video speed, dialogue-boost & brightness memory.
+- **ReplayGain Loudness, Smart Playlists, CarPlay Drive Dock & Batch Auto-Tag:** Adds on-device **ReplayGain** track normalization, track-count sleep timer (`3T / 5T`), 1-tap **`Artist - Title` Batch Auto-Tagger**, **Smart Mixes** (`Recently Added`, `Most Played`, `Hi-Res Lossless`), an upgraded **Drive Mode** with Up Next queue chips, and live **CarPlay** library auto-refresh.
+- **Offline Browser Save, Reader Studio, Tab Groups & Wi-Fi File Portal:** Saves pages offline as **PDF** or **Web Archive** straight into Files; adds **Reader Typography** (`A-`/`A+` & 4 paper themes), pull-to-refresh, double-tap URL bar scroll-to-top, instant search-engine switcher pills, per-site Desktop/Sniffer/Clear Cookies & Shield domain chart, **Browser Tab Groups**, async recursive **Folder Sizes** in Files, and a modernized **Dark Glass Drag-and-Drop Wi-Fi File Portal**.
 
 ## ✨ What's New in iOS `v2.2.2` (Build 21)
 
@@ -106,7 +114,7 @@ https://raw.githubusercontent.com/Parbindersran/DownMergrPro-Releases/main/apps.
 ```
 
 ### Direct Downloads
-- **iOS / iPadOS (`.ipa` — Latest `v2.2.2`):** Download `DownMergrPro-v2.2.2.ipa` from [v2.2.2 Release](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.2.2) for TrollStore, AltStore, SideStore, or developer certificate signing (previous releases preserved at [v2.2.1](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.2.1), [v2.2.0](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.2.0), [v2.1.0](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.1.0), [v2.0.0](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.0.0), [v1.9.0](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.9.0), [v1.8.0](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.8.0), [v1.7.6](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.7.6) &amp; [v1.7.0](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.7.0)).
+- **iOS / iPadOS (`.ipa` — Latest `v2.3.0`):** Download `DownMergrPro-v2.3.0.ipa` from [v2.3.0 Release](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.3.0) for TrollStore, AltStore, SideStore, or developer certificate signing (previous releases preserved at [v2.2.2](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.2.2), [v2.2.1](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.2.1), [v2.2.0](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.2.0), [v2.1.0](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.1.0), [v2.0.0](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.0.0), [v1.9.0](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.9.0), [v1.8.0](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.8.0), [v1.7.6](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.7.6) &amp; [v1.7.0](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.7.0)).
 - **Android (`API 24+`, `.apk` — Latest `v2.1.0`):** Download `DownMergrPro-v2.1.0.apk` directly from [v2.1.0 Release](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.1.0) (previous release at [v1.7.0](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.7.0)).
 
 ---

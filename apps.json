@@ -24,6 +24,16 @@
       ],
       "versions": [
         {
+          "version": "2.3.0",
+          "buildVersion": "22",
+          "date": "2026-12-27",
+          "localizedDescription": "v2.3.0 — Smart Transfers, Offline Web & Reader Typography, Dual Subtitles & Auto VTT Sprites, 4 Mini-Player Styles & Settings Previews, ReplayGain & Smart Playlists, Browser Tab Groups & Pull-to-Refresh, CarPlay Drive Dock & Drag-and-Drop Wi-Fi Portal: Adds Bandwidth Saver during playback, customizable completion sounds & Live Activity Speed/ETA/Bytes toggles; saves pages offline as PDF/WebArchive, adds Reader A-/A+ & 4 paper themes, per-site Desktop/Sniffer toggles & cookie clearing; adds Up Next Video Queue tab, Dual Bilingual Subtitles, auto-generated scrub sprites, Zoom % badge & folder speed/brightness memory; adds 4 selectable Mini-Player UI styles (Floating Glass, Compact Pill, Vinyl Dock, Waveform Bar) with live preview in Settings & live .lrc lyrics ticker; adds ReplayGain loudness normalization, batch Artist-Title auto-tagging, Smart Playlists & CarPlay Drive Mode + widget controls; adds Hybrid Paste 1-tap Audio & thumbnail, Queue Priority Top & Torrent filters; adds Tab Groups, Shield blocked-domain chart & pull-to-refresh; and upgrades Files with recursive folder sizes and a Dark Glass drag-and-drop Wi-Fi Transfer Portal.",
+          "downloadURL": "https://github.com/Parbindersran/DownMergrPro-Releases/releases/download/v2.3.0/DownMergrPro-v2.3.0.ipa",
+          "size": 75477622,
+          "sha256": "5dee24d66cafbc06a46c1a678d4cfbfab08f0ac6487c17059dce6191158546a6",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "2.2.2",
           "buildVersion": "21",
           "date": "2026-12-27",
