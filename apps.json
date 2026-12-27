@@ -24,6 +24,16 @@
       ],
       "versions": [
         {
+          "version": "2.2.1",
+          "buildVersion": "20",
+          "date": "2026-12-27",
+          "localizedDescription": "v2.2.1 — Settings Tab Crash Fix, Simplified Web Video Mini-Player, Working Video Stop/Exit Button, 3 Selectable Video HUD Styles, Upper/Lower Progress Bar & Selectable Time Readout: Fixes Settings navigation crash, declutters web Mini-Player to 4 clean controls, separates Stop/Exit from top scrub gesture, adds Cinema Edge / Minimal Floating Pill / Pro Studio Deck Video HUDs, Upper or Lower seek rail placement, and Remaining / Current / Both time readout in Settings (plus Spatial Multichannel 3D Audio, custom EQ, Turntable Vinyl & on-device stream resolver).",
+          "downloadURL": "https://github.com/Parbindersran/DownMergrPro-Releases/releases/download/v2.2.1/DownMergrPro-v2.2.1.ipa",
+          "size": 75109566,
+          "sha256": "1f9b9d51cfccee861f390348bdc465444affcb7712ccc33d2c7ea316914a7769",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "2.2.0",
           "buildVersion": "19",
           "date": "2026-12-27",

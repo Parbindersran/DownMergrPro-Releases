@@ -3,8 +3,8 @@
   <h1>DownMergr Pro — iOS, iPadOS &amp; Android</h1>
   <p><strong>Dual-Route Wi-Fi + Cellular Boost Downloader (8–256 Threads), Background Media &amp; <code>.m3u8</code> Merger, BitTorrent Client, Shield 2.0 Browser &amp; Pro Universal Media Player</strong></p>
   <p>
-    <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.2.0">
-      <img src="https://img.shields.io/badge/iOS%20%2F%20iPadOS-v2.2.0%20(.ipa)-0EA5E9?style=for-the-badge&logo=apple&logoColor=white" alt="iOS v2.2.0" />
+    <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.2.1">
+      <img src="https://img.shields.io/badge/iOS%20%2F%20iPadOS-v2.2.1%20(.ipa)-0EA5E9?style=for-the-badge&logo=apple&logoColor=white" alt="iOS v2.2.1" />
     </a>
     <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.1.0">
       <img src="https://img.shields.io/badge/Android-v2.1.0%20(.apk)-10B981?style=for-the-badge&logo=android&logoColor=white" alt="Android v2.1.0" />
@@ -35,6 +35,11 @@
 > **Note:** This public repository hosts releases, GitHub Pages, the AltStore/SideStore `apps.json` feed, and community feedback.
 
 ---
+
+## ✨ What's New in iOS `v2.2.1` (Build 20)
+
+- **Settings Tab Fix, Simple Web Mini-Player &amp; Video Stop/Exit Fix:** Resolved the Settings `List` navigation layout crash, simplified the web video Mini-Player to 4 clean actions (**Prev/-10s, Play/Pause, Next/+10s, &amp; `•••` More Menu**), and decoupled the scrub bar so the **Stop / Exit** button responds cleanly.
+- **3 Selectable Video HUDs, Upper/Lower Seek Bar &amp; Time Mode:** Switch between **Cinema Edge**, **Minimal Floating Pill**, and **Pro Studio Deck** HUDs in Settings, pick **Upper Side (Top)** or **Lower Side (Over Controls)** progress bar placement, and select **Remaining (-)**, **Current / Elapsed**, or **Both** right in Settings or by tapping the player clock.
 
 ## ✨ What's New in iOS `v2.2.0` (Build 19)
 
@@ -95,7 +100,7 @@ https://raw.githubusercontent.com/Parbindersran/DownMergrPro-Releases/main/apps.
 ```
 
 ### Direct Downloads
-- **iOS / iPadOS (`.ipa` — Latest `v2.2.0`):** Download `DownMergrPro-v2.2.0.ipa` from [v2.2.0 Release](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.2.0) for TrollStore, AltStore, SideStore, or developer certificate signing (previous releases preserved at [v2.1.0](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.1.0), [v2.0.0](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.0.0), [v1.9.0](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.9.0), [v1.8.0](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.8.0), [v1.7.6](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.7.6) &amp; [v1.7.0](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.7.0)).
+- **iOS / iPadOS (`.ipa` — Latest `v2.2.1`):** Download `DownMergrPro-v2.2.1.ipa` from [v2.2.1 Release](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.2.1) for TrollStore, AltStore, SideStore, or developer certificate signing (previous releases preserved at [v2.2.0](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.2.0), [v2.1.0](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.1.0), [v2.0.0](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.0.0), [v1.9.0](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.9.0), [v1.8.0](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.8.0), [v1.7.6](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.7.6) &amp; [v1.7.0](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.7.0)).
 - **Android (`API 24+`, `.apk` — Latest `v2.1.0`):** Download `DownMergrPro-v2.1.0.apk` directly from [v2.1.0 Release](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.1.0) (previous release at [v1.7.0](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.7.0)).
 
 ---
