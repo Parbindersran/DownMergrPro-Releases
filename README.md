@@ -6,8 +6,8 @@
     <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.3.0">
       <img src="https://img.shields.io/badge/iOS%20%2F%20iPadOS-v2.3.0%20(.ipa)-0EA5E9?style=for-the-badge&logo=apple&logoColor=white" alt="iOS v2.3.0" />
     </a>
-    <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.3.0">
-      <img src="https://img.shields.io/badge/Android-v2.3.0%20(.apk)-10B981?style=for-the-badge&logo=android&logoColor=white" alt="Android v2.3.0" />
+    <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.4.0">
+      <img src="https://img.shields.io/badge/Android-v2.4.0%20(.apk)-10B981?style=for-the-badge&logo=android&logoColor=white" alt="Android v2.4.0" />
     </a>
     <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases">
       <img src="https://img.shields.io/github/downloads/Parbindersran/DownMergrPro-Releases/total?style=for-the-badge&color=06B6D4&label=Total%20Downloads" alt="Total Downloads" />
@@ -35,6 +35,14 @@
 > **Note:** This public repository hosts releases, GitHub Pages, the AltStore/SideStore `apps.json` feed, and community feedback.
 
 ---
+
+## ✨ What's New in Android `v2.4.0` (Build 23)
+
+- **Material You Dynamic Color (`API 31+`) &amp; Backdrop Blur** — Adaptive wallpaper-derived palettes, optional translucent backdrop blur, tabular telemetry numerals (`tnum`), spring/shimmer progress polish, and tablet/foldable navigation rail + two-pane settings.
+- **Home Screen Widget, Quick Settings Tile &amp; App Shortcuts** — Monitor live transfer speed from your launcher, pause/resume from Android's quick tile shade, or jump straight into Paste Link and Private Browser.
+- **System `MediaSession`, DoH/Proxy &amp; Night Owl Scheduler** — Rich lock-screen/Bluetooth/Android Auto playback controls, DNS-over-HTTPS presets, HTTP/SOCKS proxy routing, and scheduled overnight download windows.
+- **Batch Link Importer, Filename Cleanup &amp; Auto-Clean** — Queue `.txt`/`.m3u` or multi-line link batches in one tap, auto-strip noisy filename tokens, and purge aged finished transfer records on a schedule.
+- **Built-In PDF Tools, LAN Smart TV Cast &amp; Dual-Subtitle `.srt` Merger** — Merge PDFs or convert images to PDF offline, cast downloaded media + VTT captions to Wi-Fi Smart TVs via local `206 Partial Content` streaming, and search/merge dual `.srt` subtitle tracks.
 
 ## ✨ What's New in `v2.3.0` (iOS, iPadOS &amp; Android — Build 22)
 
@@ -115,7 +123,7 @@ https://raw.githubusercontent.com/Parbindersran/DownMergrPro-Releases/main/apps.
 
 ### Direct Downloads
 - **iOS / iPadOS (`.ipa` — Latest `v2.3.0`):** Download `DownMergrPro-v2.3.0.ipa` from [v2.3.0 Release](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.3.0) for TrollStore, AltStore, SideStore, or developer certificate signing (previous releases preserved at [v2.2.2](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.2.2), [v2.2.1](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.2.1), [v2.2.0](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.2.0), [v2.1.0](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.1.0), [v2.0.0](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.0.0), [v1.9.0](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.9.0), [v1.8.0](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.8.0), [v1.7.6](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.7.6) &amp; [v1.7.0](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.7.0)).
-- **Android (`API 24+`, `.apk` — Latest `v2.3.0`):** Download `DownMergrPro-v2.3.0.apk` directly from [v2.3.0 Release](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.3.0) (previous releases at [v2.1.0](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.1.0) &amp; [v1.7.0](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.7.0)).
+- **Android (`API 24+`, `.apk` — Latest `v2.4.0`):** Download `DownMergrPro-v2.4.0.apk` directly from [v2.4.0 Release](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.4.0) (previous releases at [v2.3.0](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.3.0), [v2.1.0](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.1.0) &amp; [v1.7.0](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.7.0)).
 
 ---
 
