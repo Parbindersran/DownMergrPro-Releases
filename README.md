@@ -3,8 +3,8 @@
   <h1>DownMergr Pro — iOS, iPadOS &amp; Android</h1>
   <p><strong>Dual-Route Wi-Fi + Cellular Boost Downloader (8–256 Threads), Background Media &amp; <code>.m3u8</code> Merger, BitTorrent Client, Shield 2.0 Browser &amp; Pro Universal Media Player</strong></p>
   <p>
-    <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.3.0">
-      <img src="https://img.shields.io/badge/iOS%20%2F%20iPadOS-v2.3.0%20(.ipa)-0EA5E9?style=for-the-badge&logo=apple&logoColor=white" alt="iOS v2.3.0" />
+    <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.4.1">
+      <img src="https://img.shields.io/badge/iOS%20%2F%20iPadOS-v2.4.1%20(.ipa)-0EA5E9?style=for-the-badge&logo=apple&logoColor=white" alt="iOS v2.4.1" />
     </a>
     <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.4.0">
       <img src="https://img.shields.io/badge/Android-v2.4.0%20(.apk)-10B981?style=for-the-badge&logo=android&logoColor=white" alt="Android v2.4.0" />
@@ -35,6 +35,14 @@
 > **Note:** This public repository hosts releases, GitHub Pages, the AltStore/SideStore `apps.json` feed, and community feedback.
 
 ---
+
+## ✨ What's New in iOS / iPadOS `v2.4.1` (Build 24 — iOS 16+ Universal)
+
+- **TrollStore iOS 16 &amp; 17 Support (One Universal IPA):** Lowered deployment target cleanly to **iOS 16.0+**, thin-signed arm64 extensions/frameworks, and guarded iOS 17+ modifiers so one code-signed IPA installs smoothly via **TrollStore** and **AltStore / SideStore**.
+- **Native iOS System Files Access &amp; Files Tab Fixes:** Replaced SwiftUI pickers with native `UIDocumentPickerViewController` + `NSFileCoordinator`, added **Open File from System Files…** &amp; **Import Files Here…**, expanded `CFBundleDocumentTypes` (*Open in DownMergr Pro* for videos, music, archives, PDFs &amp; docs), fixed row selection/opening, QuickLook **Done**, and nested subfolder Move.
+- **Auto-Sleep / Auto-Close on Finish &amp; Clean Mini-Player Stop:** Added **After Downloads Finish** (`Off / Sleep / Close App`) in Settings, Downloads bar &amp; New Download sheet with a 3s cancelable countdown; closing Mini-Player (`×` / swipe) stops Audio, Video &amp; Browser playback completely.
+- **Browser Auth Headers, Link Recovery, Public Trackers &amp; 5s Benchmark:** Capture/edit `Referer`, `Cookie`, `User-Agent` &amp; custom headers; **Re-Grab Fresh Link in Browser** keeping partial chunks; auto-updating public BitTorrent trackers; and a **5-Second Dual-Route Speed Benchmark**.
+- **Media Toolbox, Chapters + Smart Skip Intro &amp; Audio Crossfade:** Extract `.m4a` audio or trim video/audio clips on-device; parse embedded chapters &amp; smart auto-hiding Intro/Credits skip; true overlapping equal-power Audio Crossfade (`0s–8s`) &amp; Gapless playback; plus launch-to-close **Session** Data Meter and persistent Home monitor card.
 
 ## ✨ What's New in Android `v2.4.0` (Build 23)
 
