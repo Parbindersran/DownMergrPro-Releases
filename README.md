@@ -3,8 +3,8 @@
   <h1>DownMergr Pro — iOS, iPadOS &amp; Android</h1>
   <p><strong>Dual-Route Wi-Fi + Cellular Boost Downloader (8–256 Threads), Background Media &amp; <code>.m3u8</code> Merger, BitTorrent Client, Shield 2.0 Browser &amp; Pro Universal Media Player</strong></p>
   <p>
-    <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.5.3">
-      <img src="https://img.shields.io/badge/iOS%20%2F%20iPadOS-v2.5.3%20(.ipa)-0EA5E9?style=for-the-badge&logo=apple&logoColor=white" alt="iOS v2.5.3" />
+    <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.5.4">
+      <img src="https://img.shields.io/badge/iOS%20%2F%20iPadOS-v2.5.4%20(.ipa)-0EA5E9?style=for-the-badge&logo=apple&logoColor=white" alt="iOS v2.5.4" />
     </a>
     <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.5.0">
       <img src="https://img.shields.io/badge/Android-v2.5.0%20(.apk)-10B981?style=for-the-badge&logo=android&logoColor=white" alt="Android v2.5.0" />
@@ -35,6 +35,11 @@
 > **Note:** This public repository hosts releases, GitHub Pages, the AltStore/SideStore `apps.json` feed, and community feedback.
 
 ---
+
+## ✨ What's New in iOS / iPadOS `v2.5.4` (Build 29 — iOS 16+ Universal)
+
+- **Always-On Background YouTube (Minimized &amp; Locked):** Fires immediate UIKit `willResignActive` / `didEnterBackground` lifecycle preparation, holds an OS background transition audio bridge so WebKit never gets suspended mid-transition, preserves Lock Screen Now Playing state across transient pauses, and automatically picks up playback via native `AVPlayer` audio fallback if iOS pauses background video — returning cleanly to visual sync on foreground reopen.
+- **True Period-Wide Average Speed in Data Meter &amp; Data Details:** `Avg DL` now measures real active download speed across **all** downloads inside the selected window (`Session`, `Today`, `7 Days`, `30 Days`, `Year`, `All Time`) rather than only the last 5-minute rolling samples.
 
 ## ✨ What's New in iOS / iPadOS `v2.5.3` (Build 28 — iOS 16+ Universal)
 

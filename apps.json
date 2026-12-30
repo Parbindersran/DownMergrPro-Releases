@@ -24,6 +24,16 @@
       ],
       "versions": [
         {
+          "version": "2.5.4",
+          "buildVersion": "29",
+          "date": "2026-12-30",
+          "localizedDescription": "v2.5.4 (Build 29 — iOS 16+ TrollStore & Sideload Universal IPA): Keeps YouTube playing seamlessly when the app is minimized or the screen is locked using immediate UIKit background lifecycle hooks, an OS transition keep-alive audio bridge, automatic WebKit PiP/resume retries, and a seamless AVPlayer M4A audio fallback if iOS pauses background video; plus real per-period average download speeds (Session / Today / 7D / 30D / Year / All Time) across all downloads in the Data Meter and Data Details.",
+          "downloadURL": "https://github.com/Parbindersran/DownMergrPro-Releases/releases/download/v2.5.4/DownMergrPro-v2.5.4.ipa",
+          "size": 45792928,
+          "sha256": "af2bda08c8daffa4f983d56074fdc4e8e96cb0371674870a80ae48d8afbd3dd6",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.5.3",
           "buildVersion": "28",
           "date": "2026-12-30",
