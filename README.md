@@ -6,8 +6,8 @@
     <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.4.1">
       <img src="https://img.shields.io/badge/iOS%20%2F%20iPadOS-v2.4.1%20(.ipa)-0EA5E9?style=for-the-badge&logo=apple&logoColor=white" alt="iOS v2.4.1" />
     </a>
-    <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.4.0">
-      <img src="https://img.shields.io/badge/Android-v2.4.0%20(.apk)-10B981?style=for-the-badge&logo=android&logoColor=white" alt="Android v2.4.0" />
+    <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.5.0">
+      <img src="https://img.shields.io/badge/Android-v2.5.0%20(.apk)-10B981?style=for-the-badge&logo=android&logoColor=white" alt="Android v2.5.0" />
     </a>
     <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases">
       <img src="https://img.shields.io/github/downloads/Parbindersran/DownMergrPro-Releases/total?style=for-the-badge&color=06B6D4&label=Total%20Downloads" alt="Total Downloads" />
@@ -35,6 +35,14 @@
 > **Note:** This public repository hosts releases, GitHub Pages, the AltStore/SideStore `apps.json` feed, and community feedback.
 
 ---
+
+## ✨ What's New in Android `v2.5.0` (Build 24)
+
+- **1:1 iOS v2.4.1 Visual Parity, Edge Swipe-Back & Safe Exit:** Exact OLED black/slate Liquid Glass surfaces, iOS capsule switches/steppers/rounded-square badges & segmented floating dock; left-edge swipe-back across sub-menus, folders & browser history; plus hardware Back unwinding & **Confirm Exit** on main tab.
+- **Stealth Vault (AES-256-GCM), RAR/7z/TAR Explorer & Home NAS (WebDAV):** Hardware-KeyStore AES-256 `.stealth_vault` (`.nomedia`) gated by biometrics/PIN; ZIP/RAR/7z/TAR archive explorer with password-protected `.zip`/`.7z`/`.rar` extraction; and remote WebDAV/NAS browsing/upload/download in Files.
+- **Boost Route Failover, 5s Pipe Benchmark, Link Recovery & HLS `.m3u8` -> `.mp4` Muxer:** Automatic Wi-Fi <-> Cellular & mirror failover, expired HTTP `401/403/410` **"Refresh Link in Browser"** recovery, real 5-second Wi-Fi/Cellular/Combined **Test Pipe** Diagnostics benchmark, Rich Social Grabber previews, & offline `.m3u8` MP4 muxer.
+- **Pro Music FFT Visualizer, `.lrc` Importer, Tag Editor & Clip Trimmer:** Real PCM `Visualizer` FFT bands, `.lrc` lyrics file importer, extended Music Tag Editor (`Album Artist`, `Track/Disc #`, `Comment`, `Clear Art`), on-device Audio/Video Clip Trimmer, ReplayGain RMS loudness, configurable Audio Crossfade (`0–12s`), movable 4-corner Video PiP, and customizable video seek/swipe gestures.
+- **DLNA Smart TV SSDP Cast, LAN Cross-Device Beam, Multi-Day Telemetry & Widget:** Automatic UPnP Smart TV discovery & casting, `_downmergr._tcp` LAN Wi-Fi file beaming between Android & iOS, persistent `Session / Today / 7 Days / 30 Days / Year / All Time` telemetry, & interactive Clipboard **Grab** Home Widget.
 
 ## ✨ What's New in iOS / iPadOS `v2.4.1` (Build 24 — iOS 16+ Universal)
 
@@ -130,8 +138,8 @@ https://raw.githubusercontent.com/Parbindersran/DownMergrPro-Releases/main/apps.
 ```
 
 ### Direct Downloads
-- **iOS / iPadOS (`.ipa` — Latest `v2.3.0`):** Download `DownMergrPro-v2.3.0.ipa` from [v2.3.0 Release](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.3.0) for TrollStore, AltStore, SideStore, or developer certificate signing (previous releases preserved at [v2.2.2](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.2.2), [v2.2.1](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.2.1), [v2.2.0](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.2.0), [v2.1.0](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.1.0), [v2.0.0](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.0.0), [v1.9.0](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.9.0), [v1.8.0](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.8.0), [v1.7.6](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.7.6) &amp; [v1.7.0](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.7.0)).
-- **Android (`API 24+`, `.apk` — Latest `v2.4.0`):** Download `DownMergrPro-v2.4.0.apk` directly from [v2.4.0 Release](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.4.0) (previous releases at [v2.3.0](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.3.0), [v2.1.0](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.1.0) &amp; [v1.7.0](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.7.0)).
+- **iOS / iPadOS (`.ipa` — Latest `v2.4.1`):** Download `DownMergrPro-v2.4.1.ipa` from [v2.4.1 Release](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.4.1) for TrollStore, AltStore, SideStore, or developer certificate signing (previous releases preserved at [v2.3.0](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.3.0), [v2.2.2](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.2.2), [v2.2.1](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.2.1), [v2.2.0](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.2.0), [v2.1.0](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.1.0), [v2.0.0](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.0.0), [v1.9.0](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.9.0), [v1.8.0](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.8.0), [v1.7.6](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.7.6) &amp; [v1.7.0](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.7.0)).
+- **Android (`API 24+`, `.apk` — Latest `v2.5.0`):** Download `DownMergrPro-v2.5.0.apk` directly from [v2.5.0 Release](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.5.0) (previous releases at [v2.4.0](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.4.0), [v2.3.0](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.3.0), [v2.1.0](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.1.0) &amp; [v1.7.0](https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v1.7.0)).
 
 ---
 
