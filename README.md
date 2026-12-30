@@ -3,8 +3,8 @@
   <h1>DownMergr Pro — iOS, iPadOS &amp; Android</h1>
   <p><strong>Dual-Route Wi-Fi + Cellular Boost Downloader (8–256 Threads), Background Media &amp; <code>.m3u8</code> Merger, BitTorrent Client, Shield 2.0 Browser &amp; Pro Universal Media Player</strong></p>
   <p>
-    <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.5.6">
-      <img src="https://img.shields.io/badge/iOS%20%2F%20iPadOS-v2.5.6%20(.ipa)-0EA5E9?style=for-the-badge&logo=apple&logoColor=white" alt="iOS v2.5.6" />
+    <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.5.7">
+      <img src="https://img.shields.io/badge/iOS%20%2F%20iPadOS-v2.5.7%20(.ipa)-0EA5E9?style=for-the-badge&logo=apple&logoColor=white" alt="iOS v2.5.7" />
     </a>
     <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.5.0">
       <img src="https://img.shields.io/badge/Android-v2.5.0%20(.apk)-10B981?style=for-the-badge&logo=android&logoColor=white" alt="Android v2.5.0" />
@@ -35,6 +35,11 @@
 > **Note:** This public repository hosts releases, GitHub Pages, the AltStore/SideStore `apps.json` feed, and community feedback.
 
 ---
+
+## ✨ What's New in iOS / iPadOS `v2.5.7` (Build 32 — iOS 16+ Universal)
+
+- **True Synchronous PiP &amp; Native `AVPictureInPictureController` Fallback:** Fixes YouTube &amp; web video Picture-in-Picture failing on both manual `▶ PiP • BG` taps and minimize (Approach C) — runs synchronous click-gesture PiP with `webkitpresentationmodechanged` / `enterpictureinpicture` / `leavepictureinpicture` tracking, captures live `video/mp4` + `audio/mp4` streams with WebView cookies/UA/Origin/Referer, and falls back seamlessly to native `VideoPlayerEngine` + `FloatingCornerVideoOverlay` (`AVPictureInPictureController`) if WebKit refuses PiP.
+- **No-Flash Auto-PiP &amp; Clean Background Handoff:** Replaces the instant `0ms` `willResignActive` detach with a `280ms` post-`didEnterBackgroundNotification` delay and KVO-observes `isPictureInPicturePossible` so auto-PiP launches smoothly without flashing fullscreen.
 
 ## ✨ What's New in iOS / iPadOS `v2.5.6` (Build 31 — iOS 16+ Universal)
 

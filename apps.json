@@ -24,6 +24,16 @@
       ],
       "versions": [
         {
+          "version": "2.5.7",
+          "buildVersion": "32",
+          "date": "2026-12-31",
+          "localizedDescription": "v2.5.7 (Build 32 — iOS 16+ TrollStore & Sideload Universal IPA): Fixes Picture-in-Picture (PiP) both on tap (▶ PiP • BG) and when minimizing — runs synchronous DOM click PiP with real-time webkitpresentationmodechanged / enterpictureinpicture tracking, captures live video/mp4 + audio/mp4 URLs with matching cookies & headers, automatically falls back to FloatingCornerVideoOverlay + native AVPictureInPictureController when WebKit refuses PiP, delays background layer detachment to 280ms after didEnterBackgroundNotification, and observes isPictureInPicturePossible via KVO so auto-PiP starts reliably without flashing fullscreen.",
+          "downloadURL": "https://github.com/Parbindersran/DownMergrPro-Releases/releases/download/v2.5.7/DownMergrPro-v2.5.7.ipa",
+          "size": 45812649,
+          "sha256": "c874bb1f2d0db1eb7ea18ab7594437ebf109e870bd73e92580fba9777d1223b7",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.5.6",
           "buildVersion": "31",
           "date": "2026-12-30",
