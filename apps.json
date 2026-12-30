@@ -24,6 +24,16 @@
       ],
       "versions": [
         {
+          "version": "2.5.0",
+          "buildVersion": "25",
+          "date": "2026-12-30",
+          "localizedDescription": "v2.5.0 (Build 25 — iOS 16+ TrollStore & Sideload Universal IPA): Adds hardware-backed AES-256-GCM Stealth Vault gated by Face ID / Touch ID; adds RAR / 7z / TAR / GZ / XZ archive explorer with ZipCrypto password extraction; adds cross-device Wi-Fi LAN Beam (_downmergr._tcp Bonjour) between iPhone/iPad & Android; upgrades Music Visualizer with real 512-pt vDSP FFT spectrum & long-audio resume bookmarks; adds persistent 7-day Telemetry History breakdown; delivers bulletproof background playback across Music, Video & YouTube (Lock Screen & silent apps) with interruption recovery; shows YouTube & Music cover artwork everywhere (Mini-Player, Lock Screen, Queue & Transfer rows) with auto-saved covers on completion; adds Easy Webpage Grabs (Video/Music/Files) with multi-select Download Selected, optional SponsorBlock auto-skip, & browser Session Profiles (Default / Private Vault / Work); adds Per-Host smart connection limits + 1-tap Refresh Link on failed jobs; adds customizable video double-tap seek step (5-30s) & swipe zone toggles; adds Diagnostics storage health & cache cleanup; and aligns single-line Settings pickers & badges.",
+          "downloadURL": "https://github.com/Parbindersran/DownMergrPro-Releases/releases/download/v2.5.0/DownMergrPro-v2.5.0.ipa",
+          "size": 45753958,
+          "sha256": "0075731c5d545f4d1bd53c8da180a0e609bad8364ced3794087e8cdd9307811b",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.4.1",
           "buildVersion": "24",
           "date": "2026-12-29",

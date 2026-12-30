@@ -3,8 +3,8 @@
   <h1>DownMergr Pro — iOS, iPadOS &amp; Android</h1>
   <p><strong>Dual-Route Wi-Fi + Cellular Boost Downloader (8–256 Threads), Background Media &amp; <code>.m3u8</code> Merger, BitTorrent Client, Shield 2.0 Browser &amp; Pro Universal Media Player</strong></p>
   <p>
-    <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.4.1">
-      <img src="https://img.shields.io/badge/iOS%20%2F%20iPadOS-v2.4.1%20(.ipa)-0EA5E9?style=for-the-badge&logo=apple&logoColor=white" alt="iOS v2.4.1" />
+    <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.5.0">
+      <img src="https://img.shields.io/badge/iOS%20%2F%20iPadOS-v2.5.0%20(.ipa)-0EA5E9?style=for-the-badge&logo=apple&logoColor=white" alt="iOS v2.5.0" />
     </a>
     <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.5.0">
       <img src="https://img.shields.io/badge/Android-v2.5.0%20(.apk)-10B981?style=for-the-badge&logo=android&logoColor=white" alt="Android v2.5.0" />
@@ -35,6 +35,14 @@
 > **Note:** This public repository hosts releases, GitHub Pages, the AltStore/SideStore `apps.json` feed, and community feedback.
 
 ---
+
+## ✨ What's New in iOS / iPadOS `v2.5.0` (Build 25 — iOS 16+ Universal)
+
+- **AES-256-GCM Stealth Vault &amp; Multi-Format Archive Explorer:** Seal private files behind Face ID / Touch ID (`CryptoKit` AES-256-GCM `.stealth_vault`), and inspect or extract **ZIP, RAR, 7z, TAR, GZ/TGZ &amp; XZ/TXZ** archives with password prompt support.
+- **Cross-Device Wi-Fi LAN Beam &amp; 7-Day Telemetry History:** Discover nearby DownMergr iPhone, iPad &amp; Android devices via `_downmergr._tcp` Bonjour/mDNS to beam files over local Wi-Fi, plus persistent **7-Day Transfer History** charts &amp; Diagnostics storage health cleanup.
+- **Bulletproof Background Playback &amp; Cover Art Everywhere:** Interruption-safe Lock Screen playback for YouTube, Music &amp; Video (even while switching to silent apps), real **512-pt `vDSP` FFT Visualizer**, long-audio (`&gt; 10 min`) bookmarks, and YouTube/Music cover art across Mini-Player, Lock Screen, Up Next Queue &amp; Download rows.
+- **Easy Webpage Grabs, Multi-Select &amp; SponsorBlock:** Auto-scan webpage Video, Music &amp; Direct Files with codec/size badges and **Download Selected (N)** checkboxes, toggleable **SponsorBlock** auto-skip, &amp; **Default / Private Vault / Work** Browser session profiles.
+- **Pro Cinema Gestures, Smart Host Caps &amp; UI Polish:** Configurable video double-tap step (`5s–30s`) &amp; swipe zones, smart per-host thread memory + 1-tap **Refresh** on failed jobs, and clean single-line Settings pickers &amp; edge-faded pill bars.
 
 ## ✨ What's New in Android `v2.5.0` (Build 24)
 
