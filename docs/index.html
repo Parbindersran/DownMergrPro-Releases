@@ -383,14 +383,14 @@
         <h1>DownMergr Pro for iOS &amp; Android</h1>
         <p class="subtitle">Multi-engine download manager for iOS, iPadOS &amp; Android featuring Wi-Fi + Mobile Data Boost (8–256 threads), auto-opening <code>magnet:</code> &amp; <code>.torrent</code> sheets, Safari Auto-Detector extension, Shield 2.0 Ad/Tracker Browser with persistent tabs &amp; background media playback, Basic-first + Tabbed Studio Music &amp; Pro Universal Video Players, 6 Tab Bar styles, Category Settings with live previews, &amp; OLED Black Liquid Glass UI.</p>
         <div class="badges">
-          <span class="badge blue">iOS / iPadOS v2.5.7 (.ipa)</span>
+          <span class="badge blue">iOS / iPadOS v2.5.8 (.ipa)</span>
           <span class="badge green">Android v2.5.0 (.apk)</span>
           <span class="badge" id="totalDownloadsBadge">Releases &amp; Sideload</span>
           <span class="badge amber" id="starsBadge">★ Star on GitHub</span>
           <span class="badge">100% On-Device Privacy</span>
         </div>
         <div class="actions">
-          <a class="btn btn-primary" href="https://github.com/Parbindersran/DownMergrPro-Releases/releases/download/v2.5.7/DownMergrPro-v2.5.7.ipa">🍎 Download iOS .IPA (v2.5.7)</a>
+          <a class="btn btn-primary" href="https://github.com/Parbindersran/DownMergrPro-Releases/releases/download/v2.5.8/DownMergrPro-v2.5.8.ipa">🍎 Download iOS .IPA (v2.5.8)</a>
           <a class="btn btn-android" href="https://github.com/Parbindersran/DownMergrPro-Releases/releases/download/v2.5.0/DownMergrPro-v2.5.0.apk">🤖 Download Android .APK (v2.5.0)</a>
           <a class="btn btn-secondary" href="altstore://source?url=https://raw.githubusercontent.com/Parbindersran/DownMergrPro-Releases/main/apps.json">⚡ Add to AltStore / SideStore</a>
           <a class="btn btn-secondary" href="https://x.com/parbindersran" target="_blank" rel="noopener">𝕏 Follow @parbindersran</a>
@@ -437,6 +437,15 @@
     </section>
 
     <div class="grid">
+      <section class="card">
+        <h2>✨ iOS v2.5.8 (Build 33) — YouTube BG/Lock, Local Video PiP &amp; Streaming Archives</h2>
+        <ul>
+          <li><strong>YouTube BG (Foreground, Minimized &amp; Locked):</strong> Keeps the WebView rendered behind opaque tabs, starts Approach A native audio immediately on lock/background, eliminates the Approach B <code>0ms</code> silence gap, extends fallback checks to <code>11s</code>, and unlocks WebKit PiP attributes.</li>
+          <li><strong>Local Video PiP &amp; Zero-Stop AudioSession:</strong> Uses a <code>160×90</code> root PiP host behind the background gradient, removes <code>0ms</code> <code>willResignActive</code> layer detachment, adds Corner Window KVO PiP &amp; VLC fallback, and stops <code>BackgroundKeepAliveManager</code> / background Browser tabs from clobbering active Music/Video.</li>
+          <li><strong>Archive Crash Fix:</strong> Streaming <code>256 KB</code> chunk <code>FileHandle</code> + <code>compression_stream</code> engine with ZIP Central Directory, ZIP64, unique <code>UUID</code> entries, and security-scoped external archive support.</li>
+        </ul>
+      </section>
+
       <section class="card">
         <h2>✨ iOS v2.5.7 (Build 32) — Synchronous PiP &amp; Native PiP Fallback Fix</h2>
         <ul>
@@ -590,8 +599,8 @@
         <table class="meta-table" id="versionsTable">
           <tr><td>Bundle / App ID</td><td><code>com.parbindersran.DownMergr</code></td></tr>
           <tr><td>Developer</td><td>Parbinder Singh Sran (@Parbindersran)</td></tr>
-          <tr><td>Latest Release</td><td><strong>iOS v2.5.7 (.IPA) &amp; Android v2.5.0 (.APK)</strong> <span class="dl-pill" data-tag="v2.5.7">Latest IPA</span> <span class="dl-pill" data-tag="v2.5.0">Latest APK</span></td></tr>
-          <tr><td>iOS .IPA (v2.5.7) SHA-256</td><td><code style="font-size:11px;word-break:break-all;">c874bb1f2d0db1eb7ea18ab7594437ebf109e870bd73e92580fba9777d1223b7</code></td></tr>
+          <tr><td>Latest Release</td><td><strong>iOS v2.5.8 (.IPA) &amp; Android v2.5.0 (.APK)</strong> <span class="dl-pill" data-tag="v2.5.8">Latest IPA</span> <span class="dl-pill" data-tag="v2.5.0">Latest APK</span></td></tr>
+          <tr><td>iOS .IPA (v2.5.8) SHA-256</td><td><code style="font-size:11px;word-break:break-all;">564566a9f28841c5fdde0209cb5498d5dce2c9fe6101939dcbe066923031ad43</code></td></tr>
           <tr><td>Android .APK (v2.5.0) SHA-256</td><td><code style="font-size:11px;word-break:break-all;">a10e910535ce40ce2f86119f0f727b225ad7785180a2810537e2c3b65d9ac1d0</code></td></tr>
           <tr><td>iOS Rollback (v1.7.6 / v1.7.5)</td><td><a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases" style="color:#7dd3fc;">Release Archive ↗</a></td></tr>
           <tr><td>Deep Links</td><td><code>downmergr://add?...</code> &amp; <code>magnet:?</code></td></tr>

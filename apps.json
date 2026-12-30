@@ -24,6 +24,16 @@
       ],
       "versions": [
         {
+          "version": "2.5.8",
+          "buildVersion": "33",
+          "date": "2026-12-31",
+          "localizedDescription": "v2.5.8 (Build 33 — iOS 16+ TrollStore & Sideload Universal IPA): Keeps YouTube & Browser media playing seamlessly across foreground tab switches, app minimize, and screen lock (Browser stays active behind solid backgrounds, Approach A triggers AVPlayer audio immediately on lock/background, zero-gap Approach B audioSwap, and 11s multi-stage fallback checks); fixes local Video PiP & Corner Window PiP by replacing the 1x1 bridge with a 160x90 host behind the root background, removing premature 0ms willResignActive layer detachment, wiring VLC PiP taps cleanly to the Corner Window, and fixing AVAudioSession conflicts across VideoPlayerEngine & BackgroundKeepAliveManager; and rewrites ArchiveService with constant-memory streaming FileHandle + ZIP64/DataDescriptor support to eliminate archive OOM & integer overflow crashes.",
+          "downloadURL": "https://github.com/Parbindersran/DownMergrPro-Releases/releases/download/v2.5.8/DownMergrPro-v2.5.8.ipa",
+          "size": 45985211,
+          "sha256": "564566a9f28841c5fdde0209cb5498d5dce2c9fe6101939dcbe066923031ad43",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.5.7",
           "buildVersion": "32",
           "date": "2026-12-31",

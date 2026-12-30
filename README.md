@@ -3,8 +3,8 @@
   <h1>DownMergr Pro — iOS, iPadOS &amp; Android</h1>
   <p><strong>Dual-Route Wi-Fi + Cellular Boost Downloader (8–256 Threads), Background Media &amp; <code>.m3u8</code> Merger, BitTorrent Client, Shield 2.0 Browser &amp; Pro Universal Media Player</strong></p>
   <p>
-    <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.5.7">
-      <img src="https://img.shields.io/badge/iOS%20%2F%20iPadOS-v2.5.7%20(.ipa)-0EA5E9?style=for-the-badge&logo=apple&logoColor=white" alt="iOS v2.5.7" />
+    <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.5.8">
+      <img src="https://img.shields.io/badge/iOS%20%2F%20iPadOS-v2.5.8%20(.ipa)-0EA5E9?style=for-the-badge&logo=apple&logoColor=white" alt="iOS v2.5.8" />
     </a>
     <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.5.0">
       <img src="https://img.shields.io/badge/Android-v2.5.0%20(.apk)-10B981?style=for-the-badge&logo=android&logoColor=white" alt="Android v2.5.0" />
@@ -35,6 +35,12 @@
 > **Note:** This public repository hosts releases, GitHub Pages, the AltStore/SideStore `apps.json` feed, and community feedback.
 
 ---
+
+## ✨ What's New in iOS / iPadOS `v2.5.8` (Build 33 — iOS 16+ Universal)
+
+- **Always-On Background YouTube (Foreground Tabs, Minimized &amp; Locked) + Web PiP:** Keeps `BrowserView` actively rendered behind solid tab backgrounds (instead of `opacity(0)`), triggers Approach A `AVPlayer` audio immediately on background/lock with synchronous `Origin`/`Referer`/`User-Agent` headers, removes the `0ms` silence gap in Approach B `audioSwap`, extends fallback checkpoints to `11s`, and unlocks `playsInline` / `disablePictureInPicture` on `<video>` tags.
+- **Local Video PiP, Corner Window &amp; Zero-Stop AudioSession Fixes:** Replaces the `1×1 @ 0.015` PiP host with a `160×90` host behind the root background, removes premature `0ms` `willResignActive` layer detachment in `AdvancedVideoPlayerView`, adds KVO `isPictureInPicturePossible` observers in both fullscreen &amp; corner overlays, routes VLC (`.mkv`/`.webm`) PiP taps to the Corner Window, prevents `BackgroundKeepAliveManager` / background browser tabs from clobbering local Music or Video `AVAudioSession`, and removes `.longFormAudio` from `VideoPlayerEngine`.
+- **Streaming Archive Engine (Crash Fixes):** Rewrites `ArchiveService` to use constant-memory `FileHandle` + `compression_stream` (`256 KB` chunks), ZIP Central Directory + ZIP64 + Data Descriptor parsing, `UUID` entry IDs for `ZipPeekExtractSheet`, and security-scoped access across external archives — eliminating OOM Jetsam kills and `4 GB` `UInt32` overflow traps.
 
 ## ✨ What's New in iOS / iPadOS `v2.5.7` (Build 32 — iOS 16+ Universal)
 
