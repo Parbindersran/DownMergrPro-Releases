@@ -24,6 +24,16 @@
       ],
       "versions": [
         {
+          "version": "2.5.6",
+          "buildVersion": "31",
+          "date": "2026-12-30",
+          "localizedDescription": "v2.5.6 (Build 31 — iOS 16+ TrollStore & Sideload Universal IPA): Adds a selectable 'YouTube BG Approach' picker in Settings → Shield Browser so you can switch between Approach A (Screen-Off Audio in native AVPlayer using WebView's live unlocked audio/mp4 URL + automatic multi-candidate failover), Approach B (Web <audio> Track Swap inside WebKit with AVPlayer backup), and Approach C (Floating PiP + native audio fallback when locked directly).",
+          "downloadURL": "https://github.com/Parbindersran/DownMergrPro-Releases/releases/download/v2.5.6/DownMergrPro-v2.5.6.ipa",
+          "size": 45802187,
+          "sha256": "1ae8d864ad617a977f56eb0b640c2f8bc7e5e475806a42b3771d706270332885",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.5.5",
           "buildVersion": "30",
           "date": "2026-12-30",

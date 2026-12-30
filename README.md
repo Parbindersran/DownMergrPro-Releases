@@ -3,8 +3,8 @@
   <h1>DownMergr Pro — iOS, iPadOS &amp; Android</h1>
   <p><strong>Dual-Route Wi-Fi + Cellular Boost Downloader (8–256 Threads), Background Media &amp; <code>.m3u8</code> Merger, BitTorrent Client, Shield 2.0 Browser &amp; Pro Universal Media Player</strong></p>
   <p>
-    <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.5.5">
-      <img src="https://img.shields.io/badge/iOS%20%2F%20iPadOS-v2.5.5%20(.ipa)-0EA5E9?style=for-the-badge&logo=apple&logoColor=white" alt="iOS v2.5.5" />
+    <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.5.6">
+      <img src="https://img.shields.io/badge/iOS%20%2F%20iPadOS-v2.5.6%20(.ipa)-0EA5E9?style=for-the-badge&logo=apple&logoColor=white" alt="iOS v2.5.6" />
     </a>
     <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.5.0">
       <img src="https://img.shields.io/badge/Android-v2.5.0%20(.apk)-10B981?style=for-the-badge&logo=android&logoColor=white" alt="Android v2.5.0" />
@@ -35,6 +35,13 @@
 > **Note:** This public repository hosts releases, GitHub Pages, the AltStore/SideStore `apps.json` feed, and community feedback.
 
 ---
+
+## ✨ What's New in iOS / iPadOS `v2.5.6` (Build 31 — iOS 16+ Universal)
+
+- **Settings Selector for Background YouTube (Approach A, B &amp; C):** Choose your preferred YouTube background strategy in **Settings → Shield Browser → YouTube BG Approach**:
+  - **Approach A (Screen-Off Audio — AVPlayer):** Captures WebView's live unlocked `audio/mp4` URL (already `poToken` &amp; `n`-signed, with WebView cookies/UA/Origin/Referer) and plays natively in `AVPlayer` with multi-candidate `.failed` failover when minimized or locked.
+  - **Approach B (Web `&lt;audio&gt;` Track Swap):** Swaps background playback in-page to a hidden `&lt;audio playsinline&gt;` element when leaving the app, with `AVPlayer` safety net and foreground video sync.
+  - **Approach C (Floating PiP + BG Audio):** Pops into floating hardware Picture-in-Picture on minimize, with native `AVPlayer` fallback when screen-locked directly.
 
 ## ✨ What's New in iOS / iPadOS `v2.5.5` (Build 30 — iOS 16+ Universal)
 
