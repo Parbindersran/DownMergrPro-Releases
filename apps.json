@@ -24,6 +24,16 @@
       ],
       "versions": [
         {
+          "version": "2.5.2",
+          "buildVersion": "27",
+          "date": "2026-12-30",
+          "localizedDescription": "v2.5.2 (Build 27 — iOS 16+ TrollStore & Sideload Universal IPA): Fixes a JavaScript bridge injection bug in BrowserController that stopped WKWebView media observers from running — restoring YouTube automatic Mini-Player dock handoff, synchronous Picture-in-Picture (PiP), Lock Screen & background playback, and smart pause detection when locking your screen right after hitting Play.",
+          "downloadURL": "https://github.com/Parbindersran/DownMergrPro-Releases/releases/download/v2.5.2/DownMergrPro-v2.5.2.ipa",
+          "size": 45755288,
+          "sha256": "df09d4ea8fab3f5badd085f1e7da8088f80279ff4cdabb4252c1b3fa0a7593a9",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.5.1",
           "buildVersion": "26",
           "date": "2026-12-30",

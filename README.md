@@ -3,8 +3,8 @@
   <h1>DownMergr Pro — iOS, iPadOS &amp; Android</h1>
   <p><strong>Dual-Route Wi-Fi + Cellular Boost Downloader (8–256 Threads), Background Media &amp; <code>.m3u8</code> Merger, BitTorrent Client, Shield 2.0 Browser &amp; Pro Universal Media Player</strong></p>
   <p>
-    <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.5.1">
-      <img src="https://img.shields.io/badge/iOS%20%2F%20iPadOS-v2.5.1%20(.ipa)-0EA5E9?style=for-the-badge&logo=apple&logoColor=white" alt="iOS v2.5.1" />
+    <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.5.2">
+      <img src="https://img.shields.io/badge/iOS%20%2F%20iPadOS-v2.5.2%20(.ipa)-0EA5E9?style=for-the-badge&logo=apple&logoColor=white" alt="iOS v2.5.2" />
     </a>
     <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.5.0">
       <img src="https://img.shields.io/badge/Android-v2.5.0%20(.apk)-10B981?style=for-the-badge&logo=android&logoColor=white" alt="Android v2.5.0" />
@@ -35,6 +35,10 @@
 > **Note:** This public repository hosts releases, GitHub Pages, the AltStore/SideStore `apps.json` feed, and community feedback.
 
 ---
+
+## ✨ What's New in iOS / iPadOS `v2.5.2` (Build 27 — iOS 16+ Universal)
+
+- **YouTube Background Playback, Auto Mini-Player &amp; Synchronous PiP Fix:** Fixed a JavaScript bridge newline bug inside the WKWebView media observer script that prevented playback detection from initializing — restoring automatic Mini-Player dock pickup when switching tabs or backgrounding, crisp `▶ PiP • BG` Picture-in-Picture resolution, and reliable Lock Screen / screen-off resume.
 
 ## ✨ What's New in iOS / iPadOS `v2.5.1` (Build 26 — iOS 16+ Universal)
 
