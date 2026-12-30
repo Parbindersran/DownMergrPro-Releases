@@ -24,6 +24,16 @@
       ],
       "versions": [
         {
+          "version": "2.5.5",
+          "buildVersion": "30",
+          "date": "2026-12-30",
+          "localizedDescription": "v2.5.5 (Build 30 — iOS 16+ TrollStore & Sideload Universal IPA): Keeps both local Music and YouTube/YouTube Music playing continuously when minimized or locked with unified Control Center & Lock Screen controls; fixes VideoPlayerEngine wiping out Music remote commands, eliminates redundant AVAudioSession resets on minimize, pauses background FFT mixer taps cleanly without interrupting audio, adds a background transition task between tracks of different sample rates, and upgrades YouTube background verification to multi-stage (700ms–7.5s) with auto-advance.",
+          "downloadURL": "https://github.com/Parbindersran/DownMergrPro-Releases/releases/download/v2.5.5/DownMergrPro-v2.5.5.ipa",
+          "size": 45793973,
+          "sha256": "34501f4418477c4a73b4c5e4450e40d5d107f61c4a7502939829503b0cbee3a8",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.5.4",
           "buildVersion": "29",
           "date": "2026-12-30",

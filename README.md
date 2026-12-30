@@ -3,8 +3,8 @@
   <h1>DownMergr Pro — iOS, iPadOS &amp; Android</h1>
   <p><strong>Dual-Route Wi-Fi + Cellular Boost Downloader (8–256 Threads), Background Media &amp; <code>.m3u8</code> Merger, BitTorrent Client, Shield 2.0 Browser &amp; Pro Universal Media Player</strong></p>
   <p>
-    <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.5.4">
-      <img src="https://img.shields.io/badge/iOS%20%2F%20iPadOS-v2.5.4%20(.ipa)-0EA5E9?style=for-the-badge&logo=apple&logoColor=white" alt="iOS v2.5.4" />
+    <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.5.5">
+      <img src="https://img.shields.io/badge/iOS%20%2F%20iPadOS-v2.5.5%20(.ipa)-0EA5E9?style=for-the-badge&logo=apple&logoColor=white" alt="iOS v2.5.5" />
     </a>
     <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.5.0">
       <img src="https://img.shields.io/badge/Android-v2.5.0%20(.apk)-10B981?style=for-the-badge&logo=android&logoColor=white" alt="Android v2.5.0" />
@@ -35,6 +35,11 @@
 > **Note:** This public repository hosts releases, GitHub Pages, the AltStore/SideStore `apps.json` feed, and community feedback.
 
 ---
+
+## ✨ What's New in iOS / iPadOS `v2.5.5` (Build 30 — iOS 16+ Universal)
+
+- **Always-On Background Music &amp; Control Center / Lock Screen Fix:** Unified `MPRemoteCommandCenter` ownership in `RemoteMediaCommandRouter` (stopping `VideoPlayerEngine` from clearing Music's remote commands), eliminated redundant `AVAudioSession` / `.longFormAudio` resets on minimize, paused heavy background FFT mixer taps cleanly without stopping playback, guarded track-to-track sample rate switches with a background task, and protected Music from background Browser tab auto-pauses.
+- **Multi-Stage Background YouTube &amp; Auto-Next:** Expands YouTube background fallback checks (`700ms → 2.2s → 4.5s → 7.5s`) with automatic Next/Previous &amp; track-end continuation when minimized or screen-locked.
 
 ## ✨ What's New in iOS / iPadOS `v2.5.4` (Build 29 — iOS 16+ Universal)
 
