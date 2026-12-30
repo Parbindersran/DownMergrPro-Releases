@@ -24,6 +24,16 @@
       ],
       "versions": [
         {
+          "version": "2.5.1",
+          "buildVersion": "26",
+          "date": "2026-12-30",
+          "localizedDescription": "v2.5.1 (Build 26 — iOS 16+ TrollStore & Sideload Universal IPA): Fixes Silent Mode hardware mute suppression, Lock Screen & background Music / YouTube / Video audio, WKWebView YouTube Mini-Player & synchronous Picture-in-Picture (PiP); remembers your Video Player orientation lock across videos while releasing to Auto outside the player; changes video HUD speed + / - controls to 0.1x precision increments; caps audio & swipe volume strictly at 100% max without overdrive distortion; prevents black video frames on Control Center / App Switcher return (didBecomeActive); and makes Lock Screen Live Activity & Widgets blend natively with your iOS Light/Dark/Wallpaper profile instead of forced OLED dark.",
+          "downloadURL": "https://github.com/Parbindersran/DownMergrPro-Releases/releases/download/v2.5.1/DownMergrPro-v2.5.1.ipa",
+          "size": 45755294,
+          "sha256": "eccb7d47ffc7aedf750d9c649d667fd72b1d119b496b2444bce9cd5190930984",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.5.0",
           "buildVersion": "25",
           "date": "2026-12-30",

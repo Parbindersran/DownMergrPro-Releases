@@ -3,8 +3,8 @@
   <h1>DownMergr Pro — iOS, iPadOS &amp; Android</h1>
   <p><strong>Dual-Route Wi-Fi + Cellular Boost Downloader (8–256 Threads), Background Media &amp; <code>.m3u8</code> Merger, BitTorrent Client, Shield 2.0 Browser &amp; Pro Universal Media Player</strong></p>
   <p>
-    <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.5.0">
-      <img src="https://img.shields.io/badge/iOS%20%2F%20iPadOS-v2.5.0%20(.ipa)-0EA5E9?style=for-the-badge&logo=apple&logoColor=white" alt="iOS v2.5.0" />
+    <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.5.1">
+      <img src="https://img.shields.io/badge/iOS%20%2F%20iPadOS-v2.5.1%20(.ipa)-0EA5E9?style=for-the-badge&logo=apple&logoColor=white" alt="iOS v2.5.1" />
     </a>
     <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.5.0">
       <img src="https://img.shields.io/badge/Android-v2.5.0%20(.apk)-10B981?style=for-the-badge&logo=android&logoColor=white" alt="Android v2.5.0" />
@@ -35,6 +35,13 @@
 > **Note:** This public repository hosts releases, GitHub Pages, the AltStore/SideStore `apps.json` feed, and community feedback.
 
 ---
+
+## ✨ What's New in iOS / iPadOS `v2.5.1` (Build 26 — iOS 16+ Universal)
+
+- **Silent Mode, Background Music &amp; YouTube Playback + PiP Fix:** Fixed `.playback` audio session options so the hardware Silent/Mute switch never suppresses playback, restored WebKit `.mixWithOthers` harmony &amp; `mediaState` Mini-Player / Picture-in-Picture triggers on YouTube, and fixed black video frames when returning from Control Center / App Switcher.
+- **Persistent Video Orientation Lock:** Remembers your chosen Lock mode (`Auto / Landscape / Portrait`) so the next video opens locked cleanly in the same orientation, while releasing back to Auto when browsing tabs.
+- **`0.1x` Video Speed Precision &amp; `100%` Audio Cap:** Video player `+` / `−` speed steps by **`0.1x`**, and volume swipes &amp; audio levels are strictly capped at **`100%`** without overdrive clipping.
+- **Native System-Blended Live Activities &amp; Widgets:** Removed forced dark overlay backings so Lock Screen Live Activity banners and widgets adapt seamlessly to your iPhone Light/Dark/Wallpaper profile.
 
 ## ✨ What's New in iOS / iPadOS `v2.5.0` (Build 25 — iOS 16+ Universal)
 
