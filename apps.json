@@ -24,6 +24,16 @@
       ],
       "versions": [
         {
+          "version": "2.5.3",
+          "buildVersion": "28",
+          "date": "2026-12-30",
+          "localizedDescription": "v2.5.3 (Build 28 — iOS 16+ TrollStore & Sideload Universal IPA): Fixes constant YouTube buffering & stalling by stopping fetch/XHR MSE chunk sniffing and redundant HEAD probes to googlevideo.com, throttling DOM MutationObserver scans during active video playback, removing AVAudioSession .mixWithOthers/re-activation glitches so Lock Screen audio stays crisp, and keeping YouTube on WebKit's adaptive MSE stream for Mini-Player & hardware PiP.",
+          "downloadURL": "https://github.com/Parbindersran/DownMergrPro-Releases/releases/download/v2.5.3/DownMergrPro-v2.5.3.ipa",
+          "size": 45757094,
+          "sha256": "0abc3c99ec5cf4b75fa76b70d59eac606bda458ab61c2867c5391d34f5ccf508",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.5.2",
           "buildVersion": "27",
           "date": "2026-12-30",

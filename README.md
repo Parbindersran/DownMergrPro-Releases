@@ -3,8 +3,8 @@
   <h1>DownMergr Pro — iOS, iPadOS &amp; Android</h1>
   <p><strong>Dual-Route Wi-Fi + Cellular Boost Downloader (8–256 Threads), Background Media &amp; <code>.m3u8</code> Merger, BitTorrent Client, Shield 2.0 Browser &amp; Pro Universal Media Player</strong></p>
   <p>
-    <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.5.2">
-      <img src="https://img.shields.io/badge/iOS%20%2F%20iPadOS-v2.5.2%20(.ipa)-0EA5E9?style=for-the-badge&logo=apple&logoColor=white" alt="iOS v2.5.2" />
+    <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.5.3">
+      <img src="https://img.shields.io/badge/iOS%20%2F%20iPadOS-v2.5.3%20(.ipa)-0EA5E9?style=for-the-badge&logo=apple&logoColor=white" alt="iOS v2.5.3" />
     </a>
     <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases/tag/v2.5.0">
       <img src="https://img.shields.io/badge/Android-v2.5.0%20(.apk)-10B981?style=for-the-badge&logo=android&logoColor=white" alt="Android v2.5.0" />
@@ -35,6 +35,10 @@
 > **Note:** This public repository hosts releases, GitHub Pages, the AltStore/SideStore `apps.json` feed, and community feedback.
 
 ---
+
+## ✨ What's New in iOS / iPadOS `v2.5.3` (Build 28 — iOS 16+ Universal)
+
+- **Zero-Stutter YouTube Playback &amp; Buffer Fix:** Stopped the browser sniffer from intercepting every YouTube MSE `googlevideo.com` video/audio chunk and firing competing `HEAD` requests while streaming, throttled background DOM rescans during active video playback, switched `AVAudioSession` cleanly to exclusive `.playback` without category flapping, and kept YouTube Mini-Player &amp; PiP on native adaptive MSE streams instead of throttled external URLs.
 
 ## ✨ What's New in iOS / iPadOS `v2.5.2` (Build 27 — iOS 16+ Universal)
 
